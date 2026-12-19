@@ -1,0 +1,21 @@
+{
+  "title": "Landmarks",
+  "description": "Galaxy center, poles and other notable places",
+  "points": [
+  {"galaxy":0,"region":"00000000","color":16711680,"type":"region","caption":"Galaxy Center (unreachable)"},
+  {"galaxy":0,"region":"7F000000","color":16711680,"type":"region","caption":"Top Pole"},
+  {"galaxy":0,"region":"80000000","color":16711680,"type":"region","caption":"Bottom Pole"},
+  {"galaxy":0,"region":"00800000","color":16711680,"type":"region","caption":"North Pole"},
+  {"galaxy":0,"region":"007FF000","color":16711680,"type":"region","caption":"South Pole"},
+  {"galaxy":0,"region":"00000800","color":16711680,"type":"region","caption":"West Pole"},
+  {"galaxy":0,"region":"000007FF","color":16711680,"type":"region","caption":"East Pole"},
+  {"galaxy":0,"region":"00800800","color":16711680,"type":"region","caption":"Alpha Spiral"},
+  {"galaxy":0,"region":"008007FF","color":16711680,"type":"region","caption":"Beta Spiral"},
+  {"galaxy":0,"region":"007FF800","color":16711680,"type":"region","caption":"Gamma Spiral"},
+  {"galaxy":0,"region":"007FF7FF","color":16711680,"type":"region","caption":"Delta Spiral"},
+  {"galaxy":0,"region":"7F7FF7FF","color":255,"type":"region","caption":"Max Limits"},
+  {"galaxy":0,"region":"80800800","color":16776960,"type":"region","caption":"Min Limits"},
+  {"galaxy":0,"region":"F8FFEFFF","color":16752640,"type":"region","caption":"Common Galaxy Hop Region"},
+  {"galaxy":0,"region":"F8FFEFFF","system":"1E0","planet":4,"color":16752640,"type":"system","caption":"Galaxy Hop System"}
+]
+}
