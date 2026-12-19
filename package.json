@@ -1,0 +1,17 @@
+{
+  "name": "nms-locations",
+  "private": true,
+  "type": "module",
+  "description": "Interesting locations in No Man's Sky, published on GitHub Pages with a generated index.json",
+  "scripts": {
+    "build": "node scripts/build-index.mjs",
+    "check": "node scripts/build-index.mjs --check",
+    "update-schema": "curl -sf https://nmsgalaxymap.com/schema/poi-collection.schema.json -o schema/poi-collection.schema.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0"
+  }
+}

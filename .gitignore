@@ -27,3 +27,6 @@ dist-ssr
 
 # Claude specific
 .claude/settings.local.json
+
+# Generated GitHub Pages site
+_site
