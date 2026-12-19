@@ -1,4 +1,5 @@
 {
+  "$schema": "https://nmsgalaxymap.com/schema/poi-collection.schema.json",
   "title": "NMS Galactic Hub Calypso",
   "description": "The Calypso regions of the Galactic Hub, with the systems, planets and moons documented on its wiki",
   "url": "https://nmsgalactichub.miraheze.org/wiki/Galactic_Hub_Calypso#Regions_Occupied",

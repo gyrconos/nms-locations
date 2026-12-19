@@ -1,4 +1,5 @@
 {
+  "$schema": "https://nmsgalaxymap.com/schema/poi-collection.schema.json",
   "title": "NMS Galactic Hub Eissentam",
   "description": "The Eissentam regions of the Galactic Hub, with the systems, planets and moons documented on its wiki",
   "url": "https://nmsgalactichub.miraheze.org/wiki/Galactic_Hub_Eissentam#Regions_Occupied",
@@ -238,6 +239,8 @@
   {"galaxy":9,"region":"0A555D2F","system":"1E7","type":"system","caption":"HUB18-1E7 Aibata","url":"https://nmsgalactichub.miraheze.org/wiki/HUB18-1E7_Aibata"},
   {"galaxy":9,"region":"08556D30","system":"018","type":"system","caption":"HUB19-18 Udeten-Uur X","url":"https://nmsgalactichub.miraheze.org/wiki/HUB19-18_Udeten-Uur_X"},
   {"galaxy":9,"region":"08556D30","system":"04D","type":"system","caption":"HUB19-4D Azurant","url":"https://nmsgalactichub.miraheze.org/wiki/HUB19-4D_Azurant"},
+  {"galaxy":9,"region":"08556D30","system":"04D","planet":1,"type":"planet","caption":"Amenniaqa","url":"https://nmsgalactichub.miraheze.org/wiki/Amenniaqa"},
+  {"galaxy":9,"region":"08556D30","system":"04D","planet":6,"type":"planet","caption":"Pikwuji","url":"https://nmsgalactichub.miraheze.org/wiki/Pikwuji"},
   {"galaxy":9,"region":"08556D30","system":"0A0","type":"system","caption":"HUB19-A0 Riiati","url":"https://nmsgalactichub.miraheze.org/wiki/HUB19-A0_Riiati"},
   {"galaxy":9,"region":"08556D30","system":"0AB","type":"system","caption":"HUB19-AB Teleyafa","url":"https://nmsgalactichub.miraheze.org/wiki/HUB19-AB_Teleyafa"},
   {"galaxy":9,"region":"08556D30","system":"0EB","type":"system","caption":"HUB19-EB Onnitsaya VIII","url":"https://nmsgalactichub.miraheze.org/wiki/HUB19-EB_Onnitsaya_VIII"},

@@ -1,3247 +1,388 @@
 {
   "$schema": "https://nmsgalaxymap.com/schema/poi-collection.schema.json",
   "title": "NMS Galactic Hub Euclid",
-  "description": "The regions of the Galactic Hub Project in Euclid, with the systems, planets and moons documented on its wiki",
+  "description": "The Euclid regions of the Galactic Hub, with the systems, planets and moons documented on its wiki",
   "url": "https://nmsgalactichub.miraheze.org/wiki/Galactic_Hub_Project#Regions_Occupied",
   "points": [
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "caption": "HUB27 Mompop Cloud",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Mompop_Cloud"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "007",
-      "caption": "HUB27-07 Sarkas-Hava",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-07_Sarkas-Hava"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "027",
-      "caption": "HUB27-27 Itysai-Lulr",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-27_Itysai-Lulr"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "029",
-      "caption": "HUB27-29 Throne of Lear",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-29_Throne_of_Lear"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "029",
-      "planet": 1,
-      "caption": "Miniss Burst",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Miniss_Burst"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "029",
-      "planet": 2,
-      "caption": "Ideobard Archea",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ideobard_Archea"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "029",
-      "planet": 3,
-      "caption": "Obscuria Scorcha",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Obscuria_Scorcha"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "029",
-      "planet": 4,
-      "caption": "Nid'hogg",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nid%27hogg"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "029",
-      "planet": 5,
-      "caption": "Viannon",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Viannon"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "029",
-      "planet": 6,
-      "caption": "Kushui",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kushui"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "032",
-      "caption": "HUB27-32 Jojens-Yovyyus",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-32_Jojens-Yovyyus"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "035",
-      "caption": "HUB27-35 Tharakis",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-35_Tharakis"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "035",
-      "planet": 1,
-      "caption": "Ēliuin",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/%C4%92liuin"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "035",
-      "planet": 2,
-      "caption": "Naevin",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Naevin"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "035",
-      "planet": 3,
-      "caption": "Akio",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Akio"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "053",
-      "caption": "HUB27-53 Minish Realm",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-53_Minish_Realm"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "053",
-      "planet": 4,
-      "caption": "Himdala",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Himdala"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "065",
-      "caption": "HUB27-65 Baseku",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-65_Baseku"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "065",
-      "planet": 1,
-      "caption": "Isonym XVI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Isonym_XVI"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "065",
-      "planet": 2,
-      "caption": "Mephi",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Mephi"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "065",
-      "planet": 3,
-      "caption": "Lavi XVI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lavi_XVI"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "065",
-      "planet": 4,
-      "caption": "Elmecu",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Elmecu"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "065",
-      "planet": 5,
-      "caption": "Lobrid S39",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lobrid_S39"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "065",
-      "planet": 6,
-      "caption": "Taffor XIX",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Taffor_XIX"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "067",
-      "caption": "HUB27-67 Eistadl XVIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-67_Eistadl_XVIII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "071",
-      "planet": 1,
-      "caption": "Cayre XV",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Cayre_XV"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "075",
-      "caption": "HUB27-25 Jearkin-Agmo",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-25_Jearkin-Agmo"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "07C",
-      "caption": "HUB27-7C Nimarkis",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-7C_Nimarkis"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "07C",
-      "planet": 1,
-      "caption": "New Ehracuse",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/New_Ehracuse"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "07C",
-      "planet": 2,
-      "caption": "Twayn XVIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Twayn_XVIII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "07C",
-      "planet": 3,
-      "caption": "Cadieg XIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Cadieg_XIII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "07C",
-      "planet": 4,
-      "caption": "Poylos O16",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Poylos_O16"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "08D",
-      "caption": "HUB27-8D Rajamdo-Nong VI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-8D_Rajamdo-Nong_VI"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0A6",
-      "caption": "HUB27-A6 Ibladud",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-A6_Ibladud"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0BC",
-      "caption": "HUB27-BC Ekings-Itr",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-BC_Ekings-Itr"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0BC",
-      "planet": 1,
-      "caption": "Nolulave XVII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nolulave_XVII"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0DC",
-      "caption": "HUB27-DC Ivnokk",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-DC_Ivnokk"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0DC",
-      "planet": 1,
-      "caption": "Midor 18/K1",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Midor_18/K1"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0DC",
-      "planet": 2,
-      "caption": "Chus Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Chus_Tau"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0DC",
-      "planet": 4,
-      "caption": "The Dark Moon",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/The_Dark_Moon"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0DC",
-      "planet": 5,
-      "caption": "The Light Moon",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/The_Light_Moon"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0DC",
-      "planet": 6,
-      "caption": "Asterion / Wottaw Prime",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Asterion"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0DF",
-      "caption": "HUB27-DF Urodun-Lupoim",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-DF_Urodun-Lupoim"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0E2",
-      "caption": "HUB27-E2 Heggjo",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-E2_Heggjo"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0F8",
-      "caption": "HUB27-F8 Divalba-Unxu",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-F8_Divalba-Unxu"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "0F8",
-      "planet": 5,
-      "caption": "Niaterit",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Niaterit"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "102",
-      "caption": "HUB27-102 Zeepzorp",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-102_Zeepzorp"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "120",
-      "planet": 3,
-      "caption": "Ralanch X",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ralanch_X"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "12A",
-      "caption": "HUB27-12A Vafilma",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-12A_Vafilma"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "153",
-      "caption": "HUB27-153 Galdud",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-153_Galdud"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "193",
-      "caption": "HUB27-193 Tirpri-Rabus",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-193_Tirpri-Rabus"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "193",
-      "planet": 1,
-      "caption": "Koha 67/Y3",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Koha_67/Y3"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "193",
-      "planet": 2,
-      "caption": "Lack",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lack"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "1B0",
-      "caption": "HUB27-1B0 Aldebaran",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-1B0_Aldebaran"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "1DC",
-      "caption": "HUB27-1DC The Silver Cord",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-1DC_The_Silver_Cord"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "1DE",
-      "caption": "Hub27-1DE Padagbo",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hub27-1DE_Padagbo"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "1DE",
-      "planet": 4,
-      "caption": "Torio Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Torio_Tau"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "200",
-      "caption": "HUB27-200 Yisolvfil",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-200_Yisolvfil"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "3FE",
-      "caption": "HUB27-3FC Tointak-Eyua",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-3FC_Tointak-Eyua"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "40A",
-      "caption": "HUB27-40A Vasysitol II",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB27-40A_Vasysitol_II"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1D",
-      "system": "426",
-      "planet": 3,
-      "caption": "Iphaslin",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Iphaslin"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "caption": "HUB20 Pewyan Adjunct",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Pewyan_Adjunct"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "036",
-      "planet": 2,
-      "caption": "Fazel",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Fazel"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "036",
-      "planet": 6,
-      "caption": "Hakyn Omega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hakyn_Omega"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "062",
-      "planet": 4,
-      "caption": "Zeleo Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Zeleo_Tau"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "0BA",
-      "planet": 2,
-      "caption": "Motsu 95/T2",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Motsu_95/T2"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "0BD",
-      "planet": 5,
-      "caption": "Esslearow Omega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Esslearow_Omega"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "0D3",
-      "planet": 2,
-      "caption": "Mogan 26/W8",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Mogan_26/W8"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "137",
-      "caption": "HUB20-137 Retro's Recall",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB20-137_Retro%27s_Recall"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "137",
-      "planet": 2,
-      "caption": "Rilboruths Nosho",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rilboruths_Nosho"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "19C",
-      "planet": 5,
-      "caption": "Zan-Ark",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Zan-Ark"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1E",
-      "system": "3F0",
-      "caption": "HUB20-3F0 Netsetse IV",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB20-3F0_Netsetse_IV"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE588C1F",
-      "caption": "HUB21 Haspra",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Haspra"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE588C1F",
-      "system": "402",
-      "caption": "HUB21-402 Rom",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB21-402_Rom"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE588C1F",
-      "system": "402",
-      "planet": 2,
-      "caption": "Baghul VII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Baghul_VII"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "caption": "HUB26 Raidelsba Boundary",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Raidelsba_Boundary"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "02D",
-      "planet": 5,
-      "caption": "Uneapot XVII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Uneapot_XVII"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "055",
-      "caption": "HUB26-055 Nozenta-Nuda",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB26-055_Nozenta-Nuda"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "055",
-      "planet": 4,
-      "caption": "Hazeleuc XVIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hazeleuc_XVIII"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "0A7",
-      "caption": "HUB26-A7 Fussare XVI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB26-A7_Fussare_XVI"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "0A7",
-      "planet": 1,
-      "caption": "New Noogade",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/New_Noogade"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "0E0",
-      "caption": "HUB26-E0 Vita Carnis",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB26-E0_Vita_Carnis"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "0F1",
-      "caption": "HUB26-F1 Lost Indigo III",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB26-F1_Lost_Indigo_III"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "0FB",
-      "caption": "HUB26-FB Mizuka-Igah XVIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB26-FB_Mizuka-Igah_XVIII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "0FD",
-      "planet": 5,
-      "caption": "Fristy Mooka",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Fristy_Mooka"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "13C",
-      "caption": "HUB26-13C Tajimi",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB26-13C_Tajimi"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "13D",
-      "caption": "HUB26-13D Hiurakan II",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB26-13D_Hiurakan_II"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "1A5",
-      "caption": "HUB26-1A5 Ignodi",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB26-1A5_Ignodi"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "1A5",
-      "planet": 1,
-      "caption": "Ignodi II",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ignodi_II"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "1A5",
-      "planet": 2,
-      "caption": "Ignodi I",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ignodi_I"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1D",
-      "system": "1A5",
-      "planet": 3,
-      "caption": "Ignodi III",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ignodi_III"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "caption": "HUB19 Oujeme Band",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Oujeme_Band"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "079",
-      "caption": "HUB19-79 Noxion Void",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB19-79_Noxion_Void"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "079",
-      "planet": 1,
-      "caption": "Ewdlewor Delta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ewdlewor_Delta"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "079",
-      "planet": 2,
-      "caption": "Awre Omega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Awre_Omega"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "14F",
-      "caption": "HUB19-14F Perrin's Hammer",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB19-14F_Perrin%27s_Hammer"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "14F",
-      "planet": 1,
-      "caption": "Irois 97/W3",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Irois_97/W3"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "15D",
-      "planet": 3,
-      "caption": "Adtown",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Adtown"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "18B",
-      "planet": 2,
-      "caption": "Uccubus III",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Uccubus_III"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "3EC",
-      "caption": "HUB19-3EC Ambrosia",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB19-3EC_Ambrosia"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "3EC",
-      "planet": 2,
-      "caption": "Irai",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Irai"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1E",
-      "system": "3EC",
-      "planet": 3,
-      "caption": "Ectiunt X",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ectiunt_X"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "caption": "HUB22 Parkim",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Parkim"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "system": "026",
-      "caption": "HUB22-26 Erkadniymixxx",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB22-26_Erkadniymixxx"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "system": "049",
-      "planet": 2,
-      "caption": "Boises VIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Boises_VIII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "system": "05C",
-      "planet": 1,
-      "caption": "Jiid 90/N2",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Jiid_90/N2"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "system": "067",
-      "planet": 6,
-      "caption": "Hudenv",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hudenv"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "system": "0B8",
-      "planet": 2,
-      "caption": "Amundsen",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Amundsen"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "system": "0C3",
-      "caption": "HUB22-C3 Stardust",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB22-C3_Stardust"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "system": "0C3",
-      "planet": 1,
-      "caption": "Sprigatito",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Sprigatito"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE589C1F",
-      "system": "421",
-      "planet": 4,
-      "caption": "Lela H34",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lela_H34"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "caption": "HUB25 Oilz",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Oilz"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "03C",
-      "caption": "HUB25-3C Kairos",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB25-3C_Kairos"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "03C",
-      "planet": 1,
-      "caption": "Calida / Haruka / Khaza / Mendax Lin / Prima Eladari / Tavor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Calida"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "09B",
-      "caption": "HUB25-9B Eledsstad",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB25-9B_Eledsstad"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "09B",
-      "planet": 1,
-      "caption": "Nevanda Delta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nevanda_Delta"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "09B",
-      "planet": 2,
-      "caption": "Hadleyc Major",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hadleyc_Major"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "09B",
-      "planet": 3,
-      "caption": "Raki D42",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Raki_D42"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "09C",
-      "caption": "HUB25-9C Sleepy Hollow",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB25-9C_Sleepy_Hollow"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "0BF",
-      "caption": "HUB25-BF Kedegor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB25-BF_Kedegor"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "0BF",
-      "planet": 1,
-      "caption": "Otne",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Otne"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "0BF",
-      "planet": 2,
-      "caption": "Labo Major",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Labo_Major"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "0ED",
-      "caption": "HUB25-ED Stjori",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB25-ED_Stjori"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "0ED",
-      "planet": 1,
-      "caption": "Evadu",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Evadu"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "0ED",
-      "planet": 2,
-      "caption": "Racourt Sabas",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Racourt_Sabas"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "0ED",
-      "planet": 3,
-      "caption": "Hinom",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hinom"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "18C",
-      "caption": "HUB25-18C Ismula",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB25-18C_Ismula"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "18C",
-      "planet": 1,
-      "caption": "Luyken Gamma",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Luyken_Gamma"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "18C",
-      "planet": 2,
-      "caption": "Moch Delta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Moch_Delta"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "18C",
-      "planet": 3,
-      "caption": "Liskesb",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Liskesb"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "18C",
-      "planet": 4,
-      "caption": "Carylair Delta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Carylair_Delta"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "18C",
-      "planet": 5,
-      "caption": "Cokpo II",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Cokpo_II"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "18C",
-      "planet": 6,
-      "caption": "Rigu 65/Y2",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rigu_65/Y2"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "402",
-      "caption": "HUB25-402 Erbert-Kado XI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB25-402_Erbert-Kado_XI"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "402",
-      "planet": 1,
-      "caption": "Wokin D25",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Wokin_D25"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "402",
-      "planet": 2,
-      "caption": "Eraceyri Gamma",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Eraceyri_Gamma"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "402",
-      "planet": 3,
-      "caption": "Abdi Prime",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Abdi_Prime"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "402",
-      "planet": 4,
-      "caption": "Dalenap IX",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Dalenap_IX"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1D",
-      "system": "402",
-      "planet": 5,
-      "caption": "Rylaion XIX",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rylaion_XIX"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "caption": "HUB24 Edvario Cloud",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Edvario_Cloud"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "system": "001",
-      "caption": "HUB24-1 Omardoins XI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB24-1_Omardoins_XI"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "system": "02E",
-      "caption": "HUB24-2E Dioscoros V",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB24-2E_Dioscoros_V"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "system": "053",
-      "caption": "HUB24-53 Monty / Uhshyua VII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB24-53_Monty"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "system": "053",
-      "planet": 2,
-      "caption": "Kogak 16/G8",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kogak_16/G8"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "system": "054",
-      "planet": 2,
-      "caption": "Ukavaci",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ukavaci"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "system": "0A3",
-      "caption": "HUB24-A3 Vilen",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB24-A3_Vilen"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "system": "15B",
-      "caption": "Gamyeoud",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Gamyeoud"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1E",
-      "system": "3F3",
-      "planet": 2,
-      "caption": "Ruburydo",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ruburydo"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "caption": "HUB23 The Arm of Minones",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/The_Arm_of_Minones"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "011",
-      "caption": "HUB23-11 Tazuphli",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB23-11_Tazuphli"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "065",
-      "caption": "HUB23-65 Nitwich",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB23-65_Nitwich"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "065",
-      "planet": 2,
-      "caption": "Itho'an",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Itho%27an"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "096",
-      "caption": "HUB23-96 Raguely",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB23-96_Raguely"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "096",
-      "planet": 1,
-      "caption": "Kufast Y30",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kufast_Y30"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "096",
-      "planet": 2,
-      "caption": "Mobusha XVIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Mobusha_XVIII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "096",
-      "planet": 3,
-      "caption": "Urham VIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Urham_VIII"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "0DD",
-      "caption": "HUB23-DD Vitus",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB23-DD_Vitus"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "0DD",
-      "planet": 2,
-      "caption": "Moonshield",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Moonshield"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "136",
-      "caption": "HUB23-136 lobotomy A1",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB23-136_lobotomy_A1"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "136",
-      "planet": 2,
-      "caption": "Lobotomy A1-2",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lobotomy_A1-2"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "137",
-      "caption": "HUB23-137 Old Hetman",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB23-137_Old_Hetman"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "167",
-      "caption": "Elysian Terminus",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Elysian_Terminus"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "196",
-      "caption": "HUB23-196 Enso",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB23-196_Enso"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "1DC",
-      "planet": 2,
-      "caption": "Oemf",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Oemf"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "1DC",
-      "planet": 5,
-      "caption": "Hani Prime",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hani_Prime"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "1DC",
-      "planet": 6,
-      "caption": "Ulaho Major",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ulaho_Major"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "1F0",
-      "caption": "HUB23-1F0 Enbayan",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB23-1F0_Enbayan"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CE58AC1F",
-      "system": "419",
-      "caption": "Hopetaw",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hopetaw"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF588C1D",
-      "caption": "HUB9 Mivabak Cluster",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Mivabak_Cluster"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1D",
-      "system": "080",
-      "planet": 2,
-      "caption": "Yexis",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Yexis"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1D",
-      "system": "0AA",
-      "planet": 4,
-      "caption": "Ensor Omega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ensor_Omega"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF588C1D",
-      "system": "3EB",
-      "caption": "HUB9-3EB SESH",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB9-3EB_SESH"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1D",
-      "system": "3EB",
-      "planet": 1,
-      "caption": "Sakkurr",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Sakkurr"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1D",
-      "system": "405",
-      "planet": 1,
-      "caption": "Ugeneath Major",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ugeneath_Major"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1D",
-      "system": "410",
-      "planet": 3,
-      "caption": "Neheal XIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Neheal_XIII"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF588C1E",
-      "caption": "HUB2 Vosagi Spur",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Vosagi_Spur"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1E",
-      "system": "067",
-      "planet": 1,
-      "caption": "New Irrhegon",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/New_Irrhegon"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1E",
-      "system": "067",
-      "planet": 2,
-      "caption": "Ryankara B29",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ryankara_B29"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1E",
-      "system": "067",
-      "planet": 3,
-      "caption": "Omyar",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Omyar"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1E",
-      "system": "067",
-      "planet": 4,
-      "caption": "Ilkle Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ilkle_Tau"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1E",
-      "system": "067",
-      "planet": 5,
-      "caption": "Kiran Omega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kiran_Omega"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF588C1E",
-      "system": "067",
-      "planet": 6,
-      "caption": "Esireenob XIV",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Esireenob_XIV"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF588C1F",
-      "caption": "HUB3 Gwrigi",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Gwrigi"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF589C1D",
-      "caption": "HUB8 Zeyaeva",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Zeyaeva"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "caption": "HUB1 Sea of Xionahui",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Sea_of_Xionahui"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "001",
-      "caption": "HUB1-1 Birthday Star",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-1_Birthday_Star"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "01D",
-      "caption": "HUB1-1D TopOfTheTree4",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-1D_TopOfTheTree4"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "026",
-      "caption": "HUB1-26 Event Horizon",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-26_Event_Horizon"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "027",
-      "caption": "HUB1-27 Deacons Rest",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-27_Deacons_Rest"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "027",
-      "planet": 1,
-      "caption": "Nogkokama Delta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nogkokama_Delta"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "033",
-      "caption": "HUB1-33 Tessera-14",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-33_Tessera-14"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "033",
-      "planet": 1,
-      "caption": "Naysan P4",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Naysan_P4"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "074",
-      "caption": "HUB1-74 Sun Tzu",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-74_Sun_Tzu"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "074",
-      "planet": 1,
-      "caption": "Sebecc Omega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Sebecc_Omega"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "074",
-      "planet": 5,
-      "caption": "Arhu",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Arhu"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "0D8",
-      "planet": 1,
-      "caption": "Lasino A12",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lasino_A12"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "0F8",
-      "caption": "HUB1-F8 Inexitor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-F8_Inexitor"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "0F8",
-      "planet": 5,
-      "caption": "Rigangde XV",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rigangde_XV"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "121",
-      "planet": 2,
-      "caption": "Yempha Omega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Yempha_Omega"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "15B",
-      "caption": "HUB1-15B Grumpy Converter",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-15B_Grumpy_Converter"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "1E0",
-      "caption": "HUB1-1E0 Luke’s Unguent",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-1E0_Luke%E2%80%99s_Unguent"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "1E0",
-      "planet": 1,
-      "caption": "Adtow Alpha",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Adtow_Alpha"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "1E0",
-      "planet": 3,
-      "caption": "Yoliskell XVIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Yoliskell_XVIII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "1E2",
-      "planet": 1,
-      "caption": "Deswinck",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Deswinck"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "1E2",
-      "planet": 4,
-      "caption": "Kualiu T20",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kualiu_T20"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "1E5",
-      "planet": 2,
-      "caption": "Hemisone Mejia",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hemisone_Mejia"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "1EF",
-      "caption": "HUB1-1EF Godchaux",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-1EF_Godchaux"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "1EF",
-      "planet": 3,
-      "caption": "Old Sabeck",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Old_Sabeck"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "412",
-      "caption": "HUB1-412 Uldosu-Nueve",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB1-412_Uldosu-Nueve"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "412",
-      "planet": 1,
-      "caption": "Tefielde Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Tefielde_Tau"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "412",
-      "planet": 2,
-      "caption": "Ukih 97/M5",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ukih_97/M5"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "412",
-      "planet": 3,
-      "caption": "Misonolu",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Misonolu"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "412",
-      "planet": 4,
-      "caption": "Suangar II",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Suangar_II"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "412",
-      "planet": 5,
-      "caption": "Neu Istalion",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Neu_Istalion"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1E",
-      "system": "412",
-      "planet": 6,
-      "caption": "Howdenni Musa",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Howdenni_Musa"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF589C1F",
-      "caption": "HUB4 Nilinun Band",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nilinun_Band"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1F",
-      "system": "02B",
-      "planet": 4,
-      "caption": "Onvil Omega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Onvil_Omega"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1F",
-      "system": "067",
-      "caption": "HUB4-67 Ares",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB4-67_Ares"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1F",
-      "system": "0AF",
-      "caption": "HUB4-AF Neushooorn",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB4-AF_Neushooorn"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF589C1F",
-      "system": "0AF",
-      "planet": 1,
-      "caption": "Kipool Delta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kipool_Delta"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1F",
-      "system": "0B5",
-      "caption": "HUB4-B5 Admiral's Reach",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB4-B5_Admiral%27s_Reach"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF589C1F",
-      "system": "1FD",
-      "caption": "Seeds Of Celest",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Seeds_Of_Celest"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "caption": "HUB7 Loalsh Cloud",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Loalsh_Cloud"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "01E",
-      "caption": "HUB7-1E Onameoka",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB7-1E_Onameoka"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "3EF",
-      "planet": 3,
-      "caption": "Neseathyomn Mega",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Neseathyomn_Mega"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "3F6",
-      "caption": "HUB7-3F6 Kagori",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB7-3F6_Kagori"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "3F6",
-      "planet": 1,
-      "caption": "Orbrinco III",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Orbrinco_III"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "3F6",
-      "planet": 2,
-      "caption": "Lampu Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lampu_Tau"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "3F6",
-      "planet": 3,
-      "caption": "Hyabl VI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hyabl_VI"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "3F6",
-      "planet": 4,
-      "caption": "Histoch Gamma",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Histoch_Gamma"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "3F6",
-      "planet": 5,
-      "caption": "Migueriu Alpha / Yupetha",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Migueriu_Alpha"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1D",
-      "system": "3F6",
-      "planet": 6,
-      "caption": "Joliv E21",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Joliv_E21"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF58AC1E",
-      "caption": "HUB6 Tujmareg",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Tujmareg"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1E",
-      "system": "1FF",
-      "caption": "HUB6-1FF Mikopid-Urpa",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB6-1FF_Mikopid-Urpa"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1E",
-      "system": "1FF",
-      "planet": 3,
-      "caption": "Aghulle Buyam",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Aghulle_Buyam"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "caption": "HUB5 Jortan Spur",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Jortan_Spur"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "06B",
-      "caption": "HUB5-6B Hecate",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-6B_Hecate"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "06B",
-      "planet": 1,
-      "caption": "Rigit",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rigit"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "06B",
-      "planet": 2,
-      "caption": "Minst",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Minst"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "06B",
-      "planet": 3,
-      "caption": "Hecate's Grove",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hecate%27s_Grove"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "06B",
-      "planet": 4,
-      "caption": "Pali",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Pali"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "06B",
-      "planet": 5,
-      "caption": "Hecate's Key",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hecate%27s_Key"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "06B",
-      "planet": 6,
-      "caption": "Hadalis",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hadalis"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0B2",
-      "caption": "HUB5-B2 Astral Sea",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-B2_Astral_Sea"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0B2",
-      "planet": 1,
-      "caption": "Luwaukele P12",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Luwaukele_P12"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0B2",
-      "planet": 2,
-      "caption": "Enport Myok",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Enport_Myok"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0B2",
-      "planet": 3,
-      "caption": "Tilefare Erima",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Tilefare_Erima"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0B2",
-      "planet": 4,
-      "caption": "Nogrinur",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nogrinur"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0B2",
-      "planet": 5,
-      "caption": "Verescom XI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Verescom_XI"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C0",
-      "caption": "HUB5-C0 Abandoned Dreams",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-C0_Abandoned_Dreams"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C1",
-      "caption": "HUB5-C1 Abash",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-C1_Abash"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C1",
-      "planet": 1,
-      "caption": "Daba 34/O9",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Daba_34/O9"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C1",
-      "planet": 2,
-      "caption": "Rundha Delta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rundha_Delta"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C1",
-      "planet": 3,
-      "caption": "Loforad Minor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Loforad_Minor"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C1",
-      "planet": 4,
-      "caption": "Aucrandow V",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Aucrandow_V"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C8",
-      "caption": "HUB5-C8 Kuitan",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-C8_Kuitan"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C8",
-      "planet": 1,
-      "caption": "Nosvilliaqu Kuhas",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nosvilliaqu_Kuhas"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C9",
-      "caption": "HUB5-C9 Aysheking",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-C9_Aysheking"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "0C9",
-      "planet": 6,
-      "caption": "Sobeit",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Sobeit"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "12F",
-      "planet": 4,
-      "caption": "Wejerenda",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Wejerenda"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "146",
-      "caption": "HUB5-146 Assembly - Hecate's Belt",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-146_Assembly_-_Hecate%27s_Belt"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "405",
-      "planet": 1,
-      "caption": "Krytek",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Krytek"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "405",
-      "planet": 2,
-      "caption": "Haka",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Haka"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "405",
-      "planet": 3,
-      "caption": "Kuydo",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kuydo"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "409",
-      "caption": "HUB5-409 Krytek's Daughters",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-409_Krytek%27s_Daughters"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "429",
-      "caption": "HUB5-429 Ver Sacrum",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB5-429_Ver_Sacrum"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "429",
-      "planet": 1,
-      "caption": "Syzygy",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Syzygy"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "429",
-      "planet": 2,
-      "caption": "Soliloquy",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Soliloquy"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "429",
-      "planet": 3,
-      "caption": "Medea",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Medea"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "429",
-      "planet": 4,
-      "caption": "Chaldea",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Chaldea"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "429",
-      "planet": 5,
-      "caption": "Zetes",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Zetes"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "CF58AC1F",
-      "system": "429",
-      "planet": 6,
-      "caption": "Ver Sacrum",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ver_Sacrum"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "caption": "HUB18 Avnise",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Avnise"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "095",
-      "caption": "HUB18-95 Malus domestica",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB18-95_Malus_domestica"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "095",
-      "planet": 1,
-      "caption": "Stayman",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Stayman"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "095",
-      "planet": 2,
-      "caption": "Red Delicious",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Red_Delicious"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "0C6",
-      "caption": "HUB18-C6 Prunus serrulata",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB18-C6_Prunus_serrulata"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "0D6",
-      "planet": 4,
-      "caption": "Naom Prime",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Naom_Prime"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "0D7",
-      "caption": "HUB18-D7 Solana",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB18-D7_Solana"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "182",
-      "planet": 3,
-      "caption": "Yidna",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Yidna"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "182",
-      "planet": 4,
-      "caption": "Alkane Delta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Alkane_Delta"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1B6",
-      "caption": "Acungca-Kion XV",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Acungca-Kion_XV"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1B6",
-      "planet": 1,
-      "caption": "Razio Minor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Razio_Minor"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1B6",
-      "planet": 2,
-      "caption": "Rixhampano Hima",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rixhampano_Hima"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1B6",
-      "planet": 3,
-      "caption": "Anyor 25/Y5",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Anyor_25/Y5"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1B6",
-      "planet": 4,
-      "caption": "Moga 27/K1",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Moga_27/K1"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1B6",
-      "planet": 5,
-      "caption": "Kuya 90/R8",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kuya_90/R8"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1B6",
-      "planet": 6,
-      "caption": "Tavi K11",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Tavi_K11"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1BC",
-      "caption": "HUB18-1BC Iupanagj",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB18-1BC_Iupanagj"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "1BC",
-      "planet": 5,
-      "caption": "Cenarbor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Cenarbor"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1D",
-      "system": "422",
-      "caption": "HUB18-422 Liala's Daughters",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB18-422_Liala%27s_Daughters"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "caption": "HUB11 Awkest",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Awkest"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "057",
-      "planet": 1,
-      "caption": "Nayme Prime",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nayme_Prime"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "072",
-      "planet": 5,
-      "caption": "Lilium",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lilium"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "098",
-      "caption": "HUB11-98 Iurazawa",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB11-98_Iurazawa"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "0E7",
-      "planet": 1,
-      "caption": "Oole VI",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Oole_VI"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "127",
-      "caption": "Benethei",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Benethei"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "180",
-      "planet": 2,
-      "caption": "Shfor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Shfor"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "197",
-      "caption": "HUB11-197 Delta Pavonis",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB11-197_Delta_Pavonis"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "197",
-      "planet": 6,
-      "caption": "Ijira Major",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ijira_Major"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "400",
-      "planet": 5,
-      "caption": "Freyja",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Freyja"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1E",
-      "system": "406",
-      "planet": 2,
-      "caption": "Aemit IV",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Aemit_IV"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D0588C1F",
-      "caption": "HUB12 Funghu Terminus",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Funghu_Terminus"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1F",
-      "system": "3F1",
-      "caption": "HUB12-3F1 Lemon Disco",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB12-3F1_Lemon_Disco"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1F",
-      "system": "3F1",
-      "planet": 6,
-      "caption": "Fuka 95/Y5",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Fuka_95/Y5"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1F",
-      "system": "40E",
-      "planet": 6,
-      "caption": "Lamptony XVII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lamptony_XVII"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0588C1F",
-      "system": "412",
-      "caption": "HUB12-412 Cryptic Bonnet",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB12-412_Cryptic_Bonnet"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1F",
-      "system": "412",
-      "planet": 4,
-      "caption": "Wikestami III",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Wikestami_III"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0588C1F",
-      "system": "412",
-      "planet": 5,
-      "caption": "Urinethan Nobo",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Urinethan_Nobo"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "caption": "HUB17 Biangen Conflux",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Biangen_Conflux"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "system": "038",
-      "caption": "Hub17-38 Ay",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hub17-38_Ay"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "system": "03A",
-      "planet": 1,
-      "caption": "Giumforg",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Giumforg"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "system": "070",
-      "caption": "HUB17-70 Immy-Ville",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB17-70_Immy-Ville"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "system": "070",
-      "planet": 3,
-      "caption": "Laboll",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Laboll"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "system": "0D2",
-      "caption": "HUB17-D2 Bishupri",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB17-D2_Bishupri"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "system": "0D4",
-      "caption": "HUB17-D4 Gensokyo",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB17-D4_Gensokyo"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "system": "16A",
-      "caption": "HUB17-16A Competition Conflux",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB17-16A_Competition_Conflux"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1D",
-      "system": "1FF",
-      "planet": 2,
-      "caption": "Entsu 48/Z8",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Entsu_48/Z8"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "caption": "HUB10 Davikto Sector",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Davikto_Sector"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "199",
-      "caption": "Hub10-199 Numenor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Hub10-199_Numenor"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "199",
-      "planet": 3,
-      "caption": "Ruok 98/B1",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Ruok_98/B1"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "1B7",
-      "caption": "HUB10-1B7 Fineshrine",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB10-1B7_Fineshrine"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "1B7",
-      "planet": 4,
-      "caption": "Lofticries",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lofticries"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "405",
-      "caption": "HUB10-405 Santeria",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB10-405_Santeria"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "405",
-      "planet": 1,
-      "caption": "Iigar 77/I3",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Iigar_77/I3"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "405",
-      "planet": 2,
-      "caption": "Aucr",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Aucr"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "405",
-      "planet": 3,
-      "caption": "Nawas 55/Z4",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nawas_55/Z4"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "405",
-      "planet": 4,
-      "caption": "Pepopoli Uttsu",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Pepopoli_Uttsu"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "405",
-      "planet": 5,
-      "caption": "New Ucesthe",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/New_Ucesthe"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "405",
-      "planet": 6,
-      "caption": "Dikegawa",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Dikegawa"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1E",
-      "system": "410",
-      "planet": 4,
-      "caption": "Rosa Misaw",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rosa_Misaw"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "caption": "HUB13 Qerooit Terminus",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Qerooit_Terminus"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "035",
-      "caption": "HUB13-35 Adhara",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB13-35_Adhara"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "0DF",
-      "caption": "HUB13-DF Wuanzhuj",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB13-DF_Wuanzhuj"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "175",
-      "caption": "HUB13-175 Anming",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB13-175_Anming"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "1AD",
-      "caption": "HUB13-1AD Potoudi",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB13-1AD_Potoudi"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "1E8",
-      "caption": "HUB13-1E8 Unsari-Iri",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB13-1E8_Unsari-Iri"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "1E8",
-      "planet": 1,
-      "caption": "Tuzim Alpha",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Tuzim_Alpha"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "1E8",
-      "planet": 2,
-      "caption": "Eoba",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Eoba"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "1E8",
-      "planet": 3,
-      "caption": "Iviann Kuji",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Iviann_Kuji"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "1E8",
-      "planet": 4,
-      "caption": "Vador Y3",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Vador_Y3"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "1E8",
-      "planet": 5,
-      "caption": "Totnewo Enoh",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Totnewo_Enoh"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "1E8",
-      "planet": 6,
-      "caption": "Yovonnin XII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Yovonnin_XII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D0589C1F",
-      "system": "401",
-      "planet": 2,
-      "caption": "Whamanu IX",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Whamanu_IX"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "caption": "HUB16 Rireith Conflux",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Rireith_Conflux"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "00D",
-      "caption": "HUB16-D Unification Day 2025",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB16-D_Unification_Day_2025"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "00D",
-      "planet": 1,
-      "caption": "Chesuterri Beta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Chesuterri_Beta"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "00D",
-      "planet": 2,
-      "caption": "Subor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Subor"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "00D",
-      "planet": 3,
-      "caption": "Edartfor",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Edartfor"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "00D",
-      "planet": 4,
-      "caption": "Embexo Prime",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Embexo_Prime"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "00D",
-      "planet": 5,
-      "caption": "Krenessi Iomiy",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Krenessi_Iomiy"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "00D",
-      "planet": 6,
-      "caption": "New Cunidu",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/New_Cunidu"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "079",
-      "caption": "HUB16-79 Nonamyaim",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB16-79_Nonamyaim"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "079",
-      "planet": 1,
-      "caption": "Puhippe XII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Puhippe_XII"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "0D8",
-      "planet": 3,
-      "caption": "Tree Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Tree_Tau"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "1BF",
-      "planet": 3,
-      "caption": "Idgerston Taka",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Idgerston_Taka"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "1CA",
-      "caption": "HUB16-1CA Asuma",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB16-1CA_Asuma"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "1CA",
-      "planet": 1,
-      "caption": "Faust Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Faust_Tau"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "1CA",
-      "planet": 2,
-      "caption": "Pirutahi Nishid",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Pirutahi_Nishid"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "1D4",
-      "caption": "HUB16-1D4 Yunque",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB16-1D4_Yunque"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "1D4",
-      "planet": 4,
-      "caption": "New Eontan",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/New_Eontan"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "1F3",
-      "planet": 1,
-      "caption": "Guseaha Z8",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Guseaha_Z8"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "205",
-      "caption": "HUB16-205 Bixiann",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB16-205_Bixiann"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "205",
-      "planet": 1,
-      "caption": "Petimius",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Petimius"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "205",
-      "planet": 2,
-      "caption": "Uthmi Beta",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Uthmi_Beta"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "20A",
-      "caption": "HUB16-20A Riqingju",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB16-20A_Riqingju"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "20A",
-      "planet": 2,
-      "caption": "Eileywo",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Eileywo"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "418",
-      "planet": 6,
-      "caption": "Reflection &#38; Remembrance",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Reflection_%26_Remembrance"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1D",
-      "system": "425",
-      "planet": 1,
-      "caption": "Jakarl",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Jakarl"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D058AC1E",
-      "caption": "HUB15 Lukyria Terminus",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Lukyria_Terminus"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1E",
-      "system": "074",
-      "caption": "HUB15-74 Unomachi",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB15-74_Unomachi"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1E",
-      "system": "074",
-      "planet": 1,
-      "caption": "Teth Tau",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Teth_Tau"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1E",
-      "system": "083",
-      "caption": "Nikaiw-Oji",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Nikaiw-Oji"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1E",
-      "system": "3FF",
-      "planet": 1,
-      "caption": "Kekeyn",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Kekeyn"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1E",
-      "system": "400",
-      "planet": 4,
-      "caption": "Amseyci Yoha",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Amseyci_Yoha"
-    },
-    {
-      "type": "region",
-      "galaxy": 0,
-      "region": "D058AC1F",
-      "caption": "HUB14 Gollodu Adjunct",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Gollodu_Adjunct"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1F",
-      "system": "068",
-      "caption": "HUB14-68 Hedeskra",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB14-68_Hedeskra"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1F",
-      "system": "401",
-      "planet": 2,
-      "caption": "New Olton",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/New_Olton"
-    },
-    {
-      "type": "system",
-      "galaxy": 0,
-      "region": "D058AC1F",
-      "system": "419",
-      "caption": "HUB14-419 Asofilm-Ugino",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/HUB14-419_Asofilm-Ugino"
-    },
-    {
-      "type": "planet",
-      "galaxy": 0,
-      "region": "D058AC1F",
-      "system": "419",
-      "planet": 1,
-      "caption": "Dederaleo VIII",
-      "url": "https://nmsgalactichub.miraheze.org/wiki/Dederaleo_VIII"
-    }
-  ]
+  {"galaxy":0,"region":"CF589C1E","type":"region","caption":"HUB1 Sea of Xionahui","url":"https://nmsgalactichub.miraheze.org/wiki/Sea_of_Xionahui"},
+  {"galaxy":0,"region":"CF588C1E","type":"region","caption":"HUB2 Vosagi Spur","url":"https://nmsgalactichub.miraheze.org/wiki/Vosagi_Spur"},
+  {"galaxy":0,"region":"CF588C1F","type":"region","caption":"HUB3 Gwrigi","url":"https://nmsgalactichub.miraheze.org/wiki/Gwrigi"},
+  {"galaxy":0,"region":"CF589C1F","type":"region","caption":"HUB4 Nilinun Band","url":"https://nmsgalactichub.miraheze.org/wiki/Nilinun_Band"},
+  {"galaxy":0,"region":"CF58AC1F","type":"region","caption":"HUB5 Jortan Spur","url":"https://nmsgalactichub.miraheze.org/wiki/Jortan_Spur"},
+  {"galaxy":0,"region":"CF58AC1E","type":"region","caption":"HUB6 Tujmareg","url":"https://nmsgalactichub.miraheze.org/wiki/Tujmareg"},
+  {"galaxy":0,"region":"CF58AC1D","type":"region","caption":"HUB7 Loalsh Cloud","url":"https://nmsgalactichub.miraheze.org/wiki/Loalsh_Cloud"},
+  {"galaxy":0,"region":"CF589C1D","type":"region","caption":"HUB8 Zeyaeva","url":"https://nmsgalactichub.miraheze.org/wiki/Zeyaeva"},
+  {"galaxy":0,"region":"CF588C1D","type":"region","caption":"HUB9 Mivabak Cluster","url":"https://nmsgalactichub.miraheze.org/wiki/Mivabak_Cluster"},
+  {"galaxy":0,"region":"D0589C1E","type":"region","caption":"HUB10 Davikto Sector","url":"https://nmsgalactichub.miraheze.org/wiki/Davikto_Sector"},
+  {"galaxy":0,"region":"D0588C1E","type":"region","caption":"HUB11 Awkest","url":"https://nmsgalactichub.miraheze.org/wiki/Awkest"},
+  {"galaxy":0,"region":"D0588C1F","type":"region","caption":"HUB12 Funghu Terminus","url":"https://nmsgalactichub.miraheze.org/wiki/Funghu_Terminus"},
+  {"galaxy":0,"region":"D0589C1F","type":"region","caption":"HUB13 Qerooit Terminus","url":"https://nmsgalactichub.miraheze.org/wiki/Qerooit_Terminus"},
+  {"galaxy":0,"region":"D058AC1F","type":"region","caption":"HUB14 Gollodu Adjunct","url":"https://nmsgalactichub.miraheze.org/wiki/Gollodu_Adjunct"},
+  {"galaxy":0,"region":"D058AC1E","type":"region","caption":"HUB15 Lukyria Terminus","url":"https://nmsgalactichub.miraheze.org/wiki/Lukyria_Terminus"},
+  {"galaxy":0,"region":"D058AC1D","type":"region","caption":"HUB16 Rireith Conflux","url":"https://nmsgalactichub.miraheze.org/wiki/Rireith_Conflux"},
+  {"galaxy":0,"region":"D0589C1D","type":"region","caption":"HUB17 Biangen Conflux","url":"https://nmsgalactichub.miraheze.org/wiki/Biangen_Conflux"},
+  {"galaxy":0,"region":"D0588C1D","type":"region","caption":"HUB18 Avnise","url":"https://nmsgalactichub.miraheze.org/wiki/Avnise"},
+  {"galaxy":0,"region":"CE589C1E","type":"region","caption":"HUB19 Oujeme Band","url":"https://nmsgalactichub.miraheze.org/wiki/Oujeme_Band"},
+  {"galaxy":0,"region":"CE588C1E","type":"region","caption":"HUB20 Pewyan Adjunct","url":"https://nmsgalactichub.miraheze.org/wiki/Pewyan_Adjunct"},
+  {"galaxy":0,"region":"CE588C1F","type":"region","caption":"HUB21 Haspra","url":"https://nmsgalactichub.miraheze.org/wiki/Haspra"},
+  {"galaxy":0,"region":"CE589C1F","type":"region","caption":"HUB22 Parkim","url":"https://nmsgalactichub.miraheze.org/wiki/Parkim"},
+  {"galaxy":0,"region":"CE58AC1F","type":"region","caption":"HUB23 The Arm of Minones","url":"https://nmsgalactichub.miraheze.org/wiki/The_Arm_of_Minones"},
+  {"galaxy":0,"region":"CE58AC1E","type":"region","caption":"HUB24 Edvario Cloud","url":"https://nmsgalactichub.miraheze.org/wiki/Edvario_Cloud"},
+  {"galaxy":0,"region":"CE58AC1D","type":"region","caption":"HUB25 Oilz","url":"https://nmsgalactichub.miraheze.org/wiki/Oilz"},
+  {"galaxy":0,"region":"CE589C1D","type":"region","caption":"HUB26 Raidelsba Boundary","url":"https://nmsgalactichub.miraheze.org/wiki/Raidelsba_Boundary"},
+  {"galaxy":0,"region":"CE588C1D","type":"region","caption":"HUB27 Mompop Cloud","url":"https://nmsgalactichub.miraheze.org/wiki/Mompop_Cloud"},
+  {"galaxy":0,"region":"CF589C1E","system":"001","type":"system","caption":"HUB1-1 Birthday Star","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-1_Birthday_Star"},
+  {"galaxy":0,"region":"CF589C1E","system":"01D","type":"system","caption":"HUB1-1D TopOfTheTree4","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-1D_TopOfTheTree4"},
+  {"galaxy":0,"region":"CF589C1E","system":"026","type":"system","caption":"HUB1-26 Event Horizon","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-26_Event_Horizon"},
+  {"galaxy":0,"region":"CF589C1E","system":"027","type":"system","caption":"HUB1-27 Deacons Rest","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-27_Deacons_Rest"},
+  {"galaxy":0,"region":"CF589C1E","system":"027","planet":1,"type":"planet","caption":"Nogkokama Delta","url":"https://nmsgalactichub.miraheze.org/wiki/Nogkokama_Delta"},
+  {"galaxy":0,"region":"CF589C1E","system":"033","type":"system","caption":"HUB1-33 Tessera-14","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-33_Tessera-14"},
+  {"galaxy":0,"region":"CF589C1E","system":"033","planet":1,"type":"planet","caption":"Naysan P4","url":"https://nmsgalactichub.miraheze.org/wiki/Naysan_P4"},
+  {"galaxy":0,"region":"CF589C1E","system":"074","type":"system","caption":"HUB1-74 Sun Tzu","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-74_Sun_Tzu"},
+  {"galaxy":0,"region":"CF589C1E","system":"074","planet":1,"type":"planet","caption":"Sebecc Omega","url":"https://nmsgalactichub.miraheze.org/wiki/Sebecc_Omega"},
+  {"galaxy":0,"region":"CF589C1E","system":"074","planet":5,"type":"planet","caption":"Arhu","url":"https://nmsgalactichub.miraheze.org/wiki/Arhu"},
+  {"galaxy":0,"region":"CF589C1E","system":"0D8","planet":1,"type":"planet","caption":"Lasino A12","url":"https://nmsgalactichub.miraheze.org/wiki/Lasino_A12"},
+  {"galaxy":0,"region":"CF589C1E","system":"0F8","type":"system","caption":"HUB1-F8 Inexitor","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-F8_Inexitor"},
+  {"galaxy":0,"region":"CF589C1E","system":"0F8","planet":5,"type":"planet","caption":"Rigangde XV","url":"https://nmsgalactichub.miraheze.org/wiki/Rigangde_XV"},
+  {"galaxy":0,"region":"CF589C1E","system":"121","planet":2,"type":"planet","caption":"Yempha Omega","url":"https://nmsgalactichub.miraheze.org/wiki/Yempha_Omega"},
+  {"galaxy":0,"region":"CF589C1E","system":"15B","type":"system","caption":"HUB1-15B Grumpy Converter","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-15B_Grumpy_Converter"},
+  {"galaxy":0,"region":"CF589C1E","system":"1E0","type":"system","caption":"HUB1-1E0 Luke’s Unguent","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-1E0_Luke%E2%80%99s_Unguent"},
+  {"galaxy":0,"region":"CF589C1E","system":"1E0","planet":1,"type":"planet","caption":"Adtow Alpha","url":"https://nmsgalactichub.miraheze.org/wiki/Adtow_Alpha"},
+  {"galaxy":0,"region":"CF589C1E","system":"1E0","planet":3,"type":"planet","caption":"Yoliskell XVIII","url":"https://nmsgalactichub.miraheze.org/wiki/Yoliskell_XVIII"},
+  {"galaxy":0,"region":"CF589C1E","system":"1E2","planet":1,"type":"planet","caption":"Deswinck","url":"https://nmsgalactichub.miraheze.org/wiki/Deswinck"},
+  {"galaxy":0,"region":"CF589C1E","system":"1E2","planet":4,"type":"planet","caption":"Kualiu T20","url":"https://nmsgalactichub.miraheze.org/wiki/Kualiu_T20"},
+  {"galaxy":0,"region":"CF589C1E","system":"1E5","planet":2,"type":"planet","caption":"Hemisone Mejia","url":"https://nmsgalactichub.miraheze.org/wiki/Hemisone_Mejia"},
+  {"galaxy":0,"region":"CF589C1E","system":"1EF","type":"system","caption":"HUB1-1EF Godchaux","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-1EF_Godchaux"},
+  {"galaxy":0,"region":"CF589C1E","system":"1EF","planet":3,"type":"planet","caption":"Old Sabeck","url":"https://nmsgalactichub.miraheze.org/wiki/Old_Sabeck"},
+  {"galaxy":0,"region":"CF589C1E","system":"412","type":"system","caption":"HUB1-412 Uldosu-Nueve","url":"https://nmsgalactichub.miraheze.org/wiki/HUB1-412_Uldosu-Nueve"},
+  {"galaxy":0,"region":"CF589C1E","system":"412","planet":1,"type":"planet","caption":"Tefielde Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Tefielde_Tau"},
+  {"galaxy":0,"region":"CF589C1E","system":"412","planet":2,"type":"planet","caption":"Ukih 97/M5","url":"https://nmsgalactichub.miraheze.org/wiki/Ukih_97/M5"},
+  {"galaxy":0,"region":"CF589C1E","system":"412","planet":3,"type":"planet","caption":"Misonolu","url":"https://nmsgalactichub.miraheze.org/wiki/Misonolu"},
+  {"galaxy":0,"region":"CF589C1E","system":"412","planet":4,"type":"planet","caption":"Suangar II","url":"https://nmsgalactichub.miraheze.org/wiki/Suangar_II"},
+  {"galaxy":0,"region":"CF589C1E","system":"412","planet":5,"type":"planet","caption":"Neu Istalion","url":"https://nmsgalactichub.miraheze.org/wiki/Neu_Istalion"},
+  {"galaxy":0,"region":"CF589C1E","system":"412","planet":6,"type":"planet","caption":"Howdenni Musa","url":"https://nmsgalactichub.miraheze.org/wiki/Howdenni_Musa"},
+  {"galaxy":0,"region":"CF588C1E","system":"067","planet":1,"type":"planet","caption":"New Irrhegon","url":"https://nmsgalactichub.miraheze.org/wiki/New_Irrhegon"},
+  {"galaxy":0,"region":"CF588C1E","system":"067","planet":2,"type":"planet","caption":"Ryankara B29","url":"https://nmsgalactichub.miraheze.org/wiki/Ryankara_B29"},
+  {"galaxy":0,"region":"CF588C1E","system":"067","planet":3,"type":"planet","caption":"Omyar","url":"https://nmsgalactichub.miraheze.org/wiki/Omyar"},
+  {"galaxy":0,"region":"CF588C1E","system":"067","planet":4,"type":"planet","caption":"Ilkle Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Ilkle_Tau"},
+  {"galaxy":0,"region":"CF588C1E","system":"067","planet":5,"type":"planet","caption":"Kiran Omega","url":"https://nmsgalactichub.miraheze.org/wiki/Kiran_Omega"},
+  {"galaxy":0,"region":"CF588C1E","system":"067","planet":6,"type":"planet","caption":"Esireenob XIV","url":"https://nmsgalactichub.miraheze.org/wiki/Esireenob_XIV"},
+  {"galaxy":0,"region":"CF589C1F","system":"02B","planet":4,"type":"planet","caption":"Onvil Omega","url":"https://nmsgalactichub.miraheze.org/wiki/Onvil_Omega"},
+  {"galaxy":0,"region":"CF589C1F","system":"067","type":"system","caption":"HUB4-67 Ares","url":"https://nmsgalactichub.miraheze.org/wiki/HUB4-67_Ares"},
+  {"galaxy":0,"region":"CF589C1F","system":"0AF","type":"system","caption":"HUB4-AF Neushooorn","url":"https://nmsgalactichub.miraheze.org/wiki/HUB4-AF_Neushooorn"},
+  {"galaxy":0,"region":"CF589C1F","system":"0AF","planet":1,"type":"planet","caption":"Kipool Delta","url":"https://nmsgalactichub.miraheze.org/wiki/Kipool_Delta"},
+  {"galaxy":0,"region":"CF589C1F","system":"0B5","type":"system","caption":"HUB4-B5 Admiral's Reach","url":"https://nmsgalactichub.miraheze.org/wiki/HUB4-B5_Admiral%27s_Reach"},
+  {"galaxy":0,"region":"CF589C1F","system":"1FD","type":"system","caption":"Seeds Of Celest","url":"https://nmsgalactichub.miraheze.org/wiki/Seeds_Of_Celest"},
+  {"galaxy":0,"region":"CF58AC1F","system":"06B","type":"system","caption":"HUB5-6B Hecate","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-6B_Hecate"},
+  {"galaxy":0,"region":"CF58AC1F","system":"06B","planet":1,"type":"planet","caption":"Rigit","url":"https://nmsgalactichub.miraheze.org/wiki/Rigit"},
+  {"galaxy":0,"region":"CF58AC1F","system":"06B","planet":2,"type":"planet","caption":"Minst","url":"https://nmsgalactichub.miraheze.org/wiki/Minst"},
+  {"galaxy":0,"region":"CF58AC1F","system":"06B","planet":3,"type":"planet","caption":"Hecate's Grove","url":"https://nmsgalactichub.miraheze.org/wiki/Hecate%27s_Grove"},
+  {"galaxy":0,"region":"CF58AC1F","system":"06B","planet":4,"type":"planet","caption":"Pali","url":"https://nmsgalactichub.miraheze.org/wiki/Pali"},
+  {"galaxy":0,"region":"CF58AC1F","system":"06B","planet":5,"type":"planet","caption":"Hecate's Key","url":"https://nmsgalactichub.miraheze.org/wiki/Hecate%27s_Key"},
+  {"galaxy":0,"region":"CF58AC1F","system":"06B","planet":6,"type":"planet","caption":"Hadalis","url":"https://nmsgalactichub.miraheze.org/wiki/Hadalis"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0B2","type":"system","caption":"HUB5-B2 Astral Sea","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-B2_Astral_Sea"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0B2","planet":1,"type":"planet","caption":"Luwaukele P12","url":"https://nmsgalactichub.miraheze.org/wiki/Luwaukele_P12"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0B2","planet":2,"type":"planet","caption":"Enport Myok","url":"https://nmsgalactichub.miraheze.org/wiki/Enport_Myok"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0B2","planet":3,"type":"planet","caption":"Tilefare Erima","url":"https://nmsgalactichub.miraheze.org/wiki/Tilefare_Erima"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0B2","planet":4,"type":"planet","caption":"Nogrinur","url":"https://nmsgalactichub.miraheze.org/wiki/Nogrinur"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0B2","planet":5,"type":"planet","caption":"Verescom XI","url":"https://nmsgalactichub.miraheze.org/wiki/Verescom_XI"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C0","type":"system","caption":"HUB5-C0 Abandoned Dreams","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-C0_Abandoned_Dreams"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C1","type":"system","caption":"HUB5-C1 Abash","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-C1_Abash"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C1","planet":1,"type":"planet","caption":"Daba 34/O9","url":"https://nmsgalactichub.miraheze.org/wiki/Daba_34/O9"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C1","planet":2,"type":"planet","caption":"Rundha Delta","url":"https://nmsgalactichub.miraheze.org/wiki/Rundha_Delta"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C1","planet":3,"type":"planet","caption":"Loforad Minor","url":"https://nmsgalactichub.miraheze.org/wiki/Loforad_Minor"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C1","planet":4,"type":"planet","caption":"Aucrandow V","url":"https://nmsgalactichub.miraheze.org/wiki/Aucrandow_V"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C8","type":"system","caption":"HUB5-C8 Kuitan","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-C8_Kuitan"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C8","planet":1,"type":"planet","caption":"Nosvilliaqu Kuhas","url":"https://nmsgalactichub.miraheze.org/wiki/Nosvilliaqu_Kuhas"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C9","type":"system","caption":"HUB5-C9 Aysheking","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-C9_Aysheking"},
+  {"galaxy":0,"region":"CF58AC1F","system":"0C9","planet":6,"type":"planet","caption":"Sobeit","url":"https://nmsgalactichub.miraheze.org/wiki/Sobeit"},
+  {"galaxy":0,"region":"CF58AC1F","system":"12F","planet":4,"type":"planet","caption":"Wejerenda","url":"https://nmsgalactichub.miraheze.org/wiki/Wejerenda"},
+  {"galaxy":0,"region":"CF58AC1F","system":"146","type":"system","caption":"HUB5-146 Assembly - Hecate's Belt","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-146_Assembly_-_Hecate%27s_Belt"},
+  {"galaxy":0,"region":"CF58AC1F","system":"405","planet":1,"type":"planet","caption":"Krytek","url":"https://nmsgalactichub.miraheze.org/wiki/Krytek"},
+  {"galaxy":0,"region":"CF58AC1F","system":"405","planet":2,"type":"planet","caption":"Haka","url":"https://nmsgalactichub.miraheze.org/wiki/Haka"},
+  {"galaxy":0,"region":"CF58AC1F","system":"405","planet":3,"type":"planet","caption":"Kuydo","url":"https://nmsgalactichub.miraheze.org/wiki/Kuydo"},
+  {"galaxy":0,"region":"CF58AC1F","system":"409","type":"system","caption":"HUB5-409 Krytek's Daughters","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-409_Krytek%27s_Daughters"},
+  {"galaxy":0,"region":"CF58AC1F","system":"429","type":"system","caption":"HUB5-429 Ver Sacrum","url":"https://nmsgalactichub.miraheze.org/wiki/HUB5-429_Ver_Sacrum"},
+  {"galaxy":0,"region":"CF58AC1F","system":"429","planet":1,"type":"planet","caption":"Syzygy","url":"https://nmsgalactichub.miraheze.org/wiki/Syzygy"},
+  {"galaxy":0,"region":"CF58AC1F","system":"429","planet":2,"type":"planet","caption":"Soliloquy","url":"https://nmsgalactichub.miraheze.org/wiki/Soliloquy"},
+  {"galaxy":0,"region":"CF58AC1F","system":"429","planet":3,"type":"planet","caption":"Medea","url":"https://nmsgalactichub.miraheze.org/wiki/Medea"},
+  {"galaxy":0,"region":"CF58AC1F","system":"429","planet":4,"type":"planet","caption":"Chaldea","url":"https://nmsgalactichub.miraheze.org/wiki/Chaldea"},
+  {"galaxy":0,"region":"CF58AC1F","system":"429","planet":5,"type":"planet","caption":"Zetes","url":"https://nmsgalactichub.miraheze.org/wiki/Zetes"},
+  {"galaxy":0,"region":"CF58AC1F","system":"429","planet":6,"type":"planet","caption":"Ver Sacrum","url":"https://nmsgalactichub.miraheze.org/wiki/Ver_Sacrum"},
+  {"galaxy":0,"region":"CF58AC1E","system":"1FF","type":"system","caption":"HUB6-1FF Mikopid-Urpa","url":"https://nmsgalactichub.miraheze.org/wiki/HUB6-1FF_Mikopid-Urpa"},
+  {"galaxy":0,"region":"CF58AC1E","system":"1FF","planet":3,"type":"planet","caption":"Aghulle Buyam","url":"https://nmsgalactichub.miraheze.org/wiki/Aghulle_Buyam"},
+  {"galaxy":0,"region":"CF58AC1D","system":"01E","type":"system","caption":"HUB7-1E Onameoka","url":"https://nmsgalactichub.miraheze.org/wiki/HUB7-1E_Onameoka"},
+  {"galaxy":0,"region":"CF58AC1D","system":"3EF","planet":3,"type":"planet","caption":"Neseathyomn Mega","url":"https://nmsgalactichub.miraheze.org/wiki/Neseathyomn_Mega"},
+  {"galaxy":0,"region":"CF58AC1D","system":"3F6","type":"system","caption":"HUB7-3F6 Kagori","url":"https://nmsgalactichub.miraheze.org/wiki/HUB7-3F6_Kagori"},
+  {"galaxy":0,"region":"CF58AC1D","system":"3F6","planet":1,"type":"planet","caption":"Orbrinco III","url":"https://nmsgalactichub.miraheze.org/wiki/Orbrinco_III"},
+  {"galaxy":0,"region":"CF58AC1D","system":"3F6","planet":2,"type":"planet","caption":"Lampu Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Lampu_Tau"},
+  {"galaxy":0,"region":"CF58AC1D","system":"3F6","planet":3,"type":"planet","caption":"Hyabl VI","url":"https://nmsgalactichub.miraheze.org/wiki/Hyabl_VI"},
+  {"galaxy":0,"region":"CF58AC1D","system":"3F6","planet":4,"type":"planet","caption":"Histoch Gamma","url":"https://nmsgalactichub.miraheze.org/wiki/Histoch_Gamma"},
+  {"galaxy":0,"region":"CF58AC1D","system":"3F6","planet":5,"type":"planet","caption":"Migueriu Alpha / Yupetha","url":"https://nmsgalactichub.miraheze.org/wiki/Migueriu_Alpha"},
+  {"galaxy":0,"region":"CF58AC1D","system":"3F6","planet":6,"type":"planet","caption":"Joliv E21","url":"https://nmsgalactichub.miraheze.org/wiki/Joliv_E21"},
+  {"galaxy":0,"region":"CF588C1D","system":"080","planet":2,"type":"planet","caption":"Yexis","url":"https://nmsgalactichub.miraheze.org/wiki/Yexis"},
+  {"galaxy":0,"region":"CF588C1D","system":"0AA","planet":4,"type":"planet","caption":"Ensor Omega","url":"https://nmsgalactichub.miraheze.org/wiki/Ensor_Omega"},
+  {"galaxy":0,"region":"CF588C1D","system":"3EB","type":"system","caption":"HUB9-3EB SESH","url":"https://nmsgalactichub.miraheze.org/wiki/HUB9-3EB_SESH"},
+  {"galaxy":0,"region":"CF588C1D","system":"3EB","planet":1,"type":"planet","caption":"Sakkurr","url":"https://nmsgalactichub.miraheze.org/wiki/Sakkurr"},
+  {"galaxy":0,"region":"CF588C1D","system":"405","planet":1,"type":"planet","caption":"Ugeneath Major","url":"https://nmsgalactichub.miraheze.org/wiki/Ugeneath_Major"},
+  {"galaxy":0,"region":"CF588C1D","system":"410","planet":3,"type":"planet","caption":"Neheal XIII","url":"https://nmsgalactichub.miraheze.org/wiki/Neheal_XIII"},
+  {"galaxy":0,"region":"D0589C1E","system":"199","type":"system","caption":"Hub10-199 Numenor","url":"https://nmsgalactichub.miraheze.org/wiki/Hub10-199_Numenor"},
+  {"galaxy":0,"region":"D0589C1E","system":"199","planet":3,"type":"planet","caption":"Ruok 98/B1","url":"https://nmsgalactichub.miraheze.org/wiki/Ruok_98/B1"},
+  {"galaxy":0,"region":"D0589C1E","system":"1B7","type":"system","caption":"HUB10-1B7 Fineshrine","url":"https://nmsgalactichub.miraheze.org/wiki/HUB10-1B7_Fineshrine"},
+  {"galaxy":0,"region":"D0589C1E","system":"1B7","planet":4,"type":"planet","caption":"Lofticries","url":"https://nmsgalactichub.miraheze.org/wiki/Lofticries"},
+  {"galaxy":0,"region":"D0589C1E","system":"405","type":"system","caption":"HUB10-405 Santeria","url":"https://nmsgalactichub.miraheze.org/wiki/HUB10-405_Santeria"},
+  {"galaxy":0,"region":"D0589C1E","system":"405","planet":1,"type":"planet","caption":"Iigar 77/I3","url":"https://nmsgalactichub.miraheze.org/wiki/Iigar_77/I3"},
+  {"galaxy":0,"region":"D0589C1E","system":"405","planet":2,"type":"planet","caption":"Aucr","url":"https://nmsgalactichub.miraheze.org/wiki/Aucr"},
+  {"galaxy":0,"region":"D0589C1E","system":"405","planet":3,"type":"planet","caption":"Nawas 55/Z4","url":"https://nmsgalactichub.miraheze.org/wiki/Nawas_55/Z4"},
+  {"galaxy":0,"region":"D0589C1E","system":"405","planet":4,"type":"planet","caption":"Pepopoli Uttsu","url":"https://nmsgalactichub.miraheze.org/wiki/Pepopoli_Uttsu"},
+  {"galaxy":0,"region":"D0589C1E","system":"405","planet":5,"type":"planet","caption":"New Ucesthe","url":"https://nmsgalactichub.miraheze.org/wiki/New_Ucesthe"},
+  {"galaxy":0,"region":"D0589C1E","system":"405","planet":6,"type":"planet","caption":"Dikegawa","url":"https://nmsgalactichub.miraheze.org/wiki/Dikegawa"},
+  {"galaxy":0,"region":"D0589C1E","system":"410","planet":4,"type":"planet","caption":"Rosa Misaw","url":"https://nmsgalactichub.miraheze.org/wiki/Rosa_Misaw"},
+  {"galaxy":0,"region":"D0588C1E","system":"057","planet":1,"type":"planet","caption":"Nayme Prime","url":"https://nmsgalactichub.miraheze.org/wiki/Nayme_Prime"},
+  {"galaxy":0,"region":"D0588C1E","system":"072","planet":5,"type":"planet","caption":"Lilium","url":"https://nmsgalactichub.miraheze.org/wiki/Lilium"},
+  {"galaxy":0,"region":"D0588C1E","system":"098","type":"system","caption":"HUB11-98 Iurazawa","url":"https://nmsgalactichub.miraheze.org/wiki/HUB11-98_Iurazawa"},
+  {"galaxy":0,"region":"D0588C1E","system":"0E7","planet":1,"type":"planet","caption":"Oole VI","url":"https://nmsgalactichub.miraheze.org/wiki/Oole_VI"},
+  {"galaxy":0,"region":"D0588C1E","system":"127","type":"system","caption":"Benethei","url":"https://nmsgalactichub.miraheze.org/wiki/Benethei"},
+  {"galaxy":0,"region":"D0588C1E","system":"180","planet":2,"type":"planet","caption":"Shfor","url":"https://nmsgalactichub.miraheze.org/wiki/Shfor"},
+  {"galaxy":0,"region":"D0588C1E","system":"197","type":"system","caption":"HUB11-197 Delta Pavonis","url":"https://nmsgalactichub.miraheze.org/wiki/HUB11-197_Delta_Pavonis"},
+  {"galaxy":0,"region":"D0588C1E","system":"197","planet":6,"type":"planet","caption":"Ijira Major","url":"https://nmsgalactichub.miraheze.org/wiki/Ijira_Major"},
+  {"galaxy":0,"region":"D0588C1E","system":"400","planet":5,"type":"planet","caption":"Freyja","url":"https://nmsgalactichub.miraheze.org/wiki/Freyja"},
+  {"galaxy":0,"region":"D0588C1E","system":"406","planet":2,"type":"planet","caption":"Aemit IV","url":"https://nmsgalactichub.miraheze.org/wiki/Aemit_IV"},
+  {"galaxy":0,"region":"D0588C1F","system":"3F1","type":"system","caption":"HUB12-3F1 Lemon Disco","url":"https://nmsgalactichub.miraheze.org/wiki/HUB12-3F1_Lemon_Disco"},
+  {"galaxy":0,"region":"D0588C1F","system":"3F1","planet":6,"type":"planet","caption":"Fuka 95/Y5","url":"https://nmsgalactichub.miraheze.org/wiki/Fuka_95/Y5"},
+  {"galaxy":0,"region":"D0588C1F","system":"40E","planet":6,"type":"planet","caption":"Lamptony XVII","url":"https://nmsgalactichub.miraheze.org/wiki/Lamptony_XVII"},
+  {"galaxy":0,"region":"D0588C1F","system":"412","type":"system","caption":"HUB12-412 Cryptic Bonnet","url":"https://nmsgalactichub.miraheze.org/wiki/HUB12-412_Cryptic_Bonnet"},
+  {"galaxy":0,"region":"D0588C1F","system":"412","planet":4,"type":"planet","caption":"Wikestami III","url":"https://nmsgalactichub.miraheze.org/wiki/Wikestami_III"},
+  {"galaxy":0,"region":"D0588C1F","system":"412","planet":5,"type":"planet","caption":"Urinethan Nobo","url":"https://nmsgalactichub.miraheze.org/wiki/Urinethan_Nobo"},
+  {"galaxy":0,"region":"D0589C1F","system":"035","type":"system","caption":"HUB13-35 Adhara","url":"https://nmsgalactichub.miraheze.org/wiki/HUB13-35_Adhara"},
+  {"galaxy":0,"region":"D0589C1F","system":"0DF","type":"system","caption":"HUB13-DF Wuanzhuj","url":"https://nmsgalactichub.miraheze.org/wiki/HUB13-DF_Wuanzhuj"},
+  {"galaxy":0,"region":"D0589C1F","system":"175","type":"system","caption":"HUB13-175 Anming","url":"https://nmsgalactichub.miraheze.org/wiki/HUB13-175_Anming"},
+  {"galaxy":0,"region":"D0589C1F","system":"1AD","type":"system","caption":"HUB13-1AD Potoudi","url":"https://nmsgalactichub.miraheze.org/wiki/HUB13-1AD_Potoudi"},
+  {"galaxy":0,"region":"D0589C1F","system":"1E8","type":"system","caption":"HUB13-1E8 Unsari-Iri","url":"https://nmsgalactichub.miraheze.org/wiki/HUB13-1E8_Unsari-Iri"},
+  {"galaxy":0,"region":"D0589C1F","system":"1E8","planet":1,"type":"planet","caption":"Tuzim Alpha","url":"https://nmsgalactichub.miraheze.org/wiki/Tuzim_Alpha"},
+  {"galaxy":0,"region":"D0589C1F","system":"1E8","planet":2,"type":"planet","caption":"Eoba","url":"https://nmsgalactichub.miraheze.org/wiki/Eoba"},
+  {"galaxy":0,"region":"D0589C1F","system":"1E8","planet":3,"type":"planet","caption":"Iviann Kuji","url":"https://nmsgalactichub.miraheze.org/wiki/Iviann_Kuji"},
+  {"galaxy":0,"region":"D0589C1F","system":"1E8","planet":4,"type":"planet","caption":"Vador Y3","url":"https://nmsgalactichub.miraheze.org/wiki/Vador_Y3"},
+  {"galaxy":0,"region":"D0589C1F","system":"1E8","planet":5,"type":"planet","caption":"Totnewo Enoh","url":"https://nmsgalactichub.miraheze.org/wiki/Totnewo_Enoh"},
+  {"galaxy":0,"region":"D0589C1F","system":"1E8","planet":6,"type":"planet","caption":"Yovonnin XII","url":"https://nmsgalactichub.miraheze.org/wiki/Yovonnin_XII"},
+  {"galaxy":0,"region":"D0589C1F","system":"401","planet":2,"type":"planet","caption":"Whamanu IX","url":"https://nmsgalactichub.miraheze.org/wiki/Whamanu_IX"},
+  {"galaxy":0,"region":"D058AC1F","system":"068","type":"system","caption":"HUB14-68 Hedeskra","url":"https://nmsgalactichub.miraheze.org/wiki/HUB14-68_Hedeskra"},
+  {"galaxy":0,"region":"D058AC1F","system":"401","planet":2,"type":"planet","caption":"New Olton","url":"https://nmsgalactichub.miraheze.org/wiki/New_Olton"},
+  {"galaxy":0,"region":"D058AC1F","system":"419","type":"system","caption":"HUB14-419 Asofilm-Ugino","url":"https://nmsgalactichub.miraheze.org/wiki/HUB14-419_Asofilm-Ugino"},
+  {"galaxy":0,"region":"D058AC1F","system":"419","planet":1,"type":"planet","caption":"Dederaleo VIII","url":"https://nmsgalactichub.miraheze.org/wiki/Dederaleo_VIII"},
+  {"galaxy":0,"region":"D058AC1E","system":"074","type":"system","caption":"HUB15-74 Unomachi","url":"https://nmsgalactichub.miraheze.org/wiki/HUB15-74_Unomachi"},
+  {"galaxy":0,"region":"D058AC1E","system":"074","planet":1,"type":"planet","caption":"Teth Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Teth_Tau"},
+  {"galaxy":0,"region":"D058AC1E","system":"083","type":"system","caption":"Nikaiw-Oji","url":"https://nmsgalactichub.miraheze.org/wiki/Nikaiw-Oji"},
+  {"galaxy":0,"region":"D058AC1E","system":"3FF","planet":1,"type":"planet","caption":"Kekeyn","url":"https://nmsgalactichub.miraheze.org/wiki/Kekeyn"},
+  {"galaxy":0,"region":"D058AC1E","system":"400","planet":4,"type":"planet","caption":"Amseyci Yoha","url":"https://nmsgalactichub.miraheze.org/wiki/Amseyci_Yoha"},
+  {"galaxy":0,"region":"D058AC1D","system":"00D","type":"system","caption":"HUB16-D Unification Day 2025","url":"https://nmsgalactichub.miraheze.org/wiki/HUB16-D_Unification_Day_2025"},
+  {"galaxy":0,"region":"D058AC1D","system":"00D","planet":1,"type":"planet","caption":"Chesuterri Beta","url":"https://nmsgalactichub.miraheze.org/wiki/Chesuterri_Beta"},
+  {"galaxy":0,"region":"D058AC1D","system":"00D","planet":2,"type":"planet","caption":"Subor","url":"https://nmsgalactichub.miraheze.org/wiki/Subor"},
+  {"galaxy":0,"region":"D058AC1D","system":"00D","planet":3,"type":"planet","caption":"Edartfor","url":"https://nmsgalactichub.miraheze.org/wiki/Edartfor"},
+  {"galaxy":0,"region":"D058AC1D","system":"00D","planet":4,"type":"planet","caption":"Embexo Prime","url":"https://nmsgalactichub.miraheze.org/wiki/Embexo_Prime"},
+  {"galaxy":0,"region":"D058AC1D","system":"00D","planet":5,"type":"planet","caption":"Krenessi Iomiy","url":"https://nmsgalactichub.miraheze.org/wiki/Krenessi_Iomiy"},
+  {"galaxy":0,"region":"D058AC1D","system":"00D","planet":6,"type":"planet","caption":"New Cunidu","url":"https://nmsgalactichub.miraheze.org/wiki/New_Cunidu"},
+  {"galaxy":0,"region":"D058AC1D","system":"079","type":"system","caption":"HUB16-79 Nonamyaim","url":"https://nmsgalactichub.miraheze.org/wiki/HUB16-79_Nonamyaim"},
+  {"galaxy":0,"region":"D058AC1D","system":"079","planet":1,"type":"planet","caption":"Puhippe XII","url":"https://nmsgalactichub.miraheze.org/wiki/Puhippe_XII"},
+  {"galaxy":0,"region":"D058AC1D","system":"0D8","planet":3,"type":"planet","caption":"Tree Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Tree_Tau"},
+  {"galaxy":0,"region":"D058AC1D","system":"1BF","planet":3,"type":"planet","caption":"Idgerston Taka","url":"https://nmsgalactichub.miraheze.org/wiki/Idgerston_Taka"},
+  {"galaxy":0,"region":"D058AC1D","system":"1CA","type":"system","caption":"HUB16-1CA Asuma","url":"https://nmsgalactichub.miraheze.org/wiki/HUB16-1CA_Asuma"},
+  {"galaxy":0,"region":"D058AC1D","system":"1CA","planet":1,"type":"planet","caption":"Faust Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Faust_Tau"},
+  {"galaxy":0,"region":"D058AC1D","system":"1CA","planet":2,"type":"planet","caption":"Pirutahi Nishid","url":"https://nmsgalactichub.miraheze.org/wiki/Pirutahi_Nishid"},
+  {"galaxy":0,"region":"D058AC1D","system":"1D4","type":"system","caption":"HUB16-1D4 Yunque","url":"https://nmsgalactichub.miraheze.org/wiki/HUB16-1D4_Yunque"},
+  {"galaxy":0,"region":"D058AC1D","system":"1D4","planet":4,"type":"planet","caption":"New Eontan","url":"https://nmsgalactichub.miraheze.org/wiki/New_Eontan"},
+  {"galaxy":0,"region":"D058AC1D","system":"1F3","planet":1,"type":"planet","caption":"Guseaha Z8","url":"https://nmsgalactichub.miraheze.org/wiki/Guseaha_Z8"},
+  {"galaxy":0,"region":"D058AC1D","system":"205","type":"system","caption":"HUB16-205 Bixiann","url":"https://nmsgalactichub.miraheze.org/wiki/HUB16-205_Bixiann"},
+  {"galaxy":0,"region":"D058AC1D","system":"205","planet":1,"type":"planet","caption":"Petimius","url":"https://nmsgalactichub.miraheze.org/wiki/Petimius"},
+  {"galaxy":0,"region":"D058AC1D","system":"205","planet":2,"type":"planet","caption":"Uthmi Beta","url":"https://nmsgalactichub.miraheze.org/wiki/Uthmi_Beta"},
+  {"galaxy":0,"region":"D058AC1D","system":"20A","type":"system","caption":"HUB16-20A Riqingju","url":"https://nmsgalactichub.miraheze.org/wiki/HUB16-20A_Riqingju"},
+  {"galaxy":0,"region":"D058AC1D","system":"20A","planet":2,"type":"planet","caption":"Eileywo","url":"https://nmsgalactichub.miraheze.org/wiki/Eileywo"},
+  {"galaxy":0,"region":"D058AC1D","system":"418","planet":6,"type":"planet","caption":"Reflection &#38; Remembrance","url":"https://nmsgalactichub.miraheze.org/wiki/Reflection_%26_Remembrance"},
+  {"galaxy":0,"region":"D058AC1D","system":"425","planet":1,"type":"planet","caption":"Jakarl","url":"https://nmsgalactichub.miraheze.org/wiki/Jakarl"},
+  {"galaxy":0,"region":"D0589C1D","system":"038","type":"system","caption":"Hub17-38 Ay","url":"https://nmsgalactichub.miraheze.org/wiki/Hub17-38_Ay"},
+  {"galaxy":0,"region":"D0589C1D","system":"03A","planet":1,"type":"planet","caption":"Giumforg","url":"https://nmsgalactichub.miraheze.org/wiki/Giumforg"},
+  {"galaxy":0,"region":"D0589C1D","system":"070","type":"system","caption":"HUB17-70 Immy-Ville","url":"https://nmsgalactichub.miraheze.org/wiki/HUB17-70_Immy-Ville"},
+  {"galaxy":0,"region":"D0589C1D","system":"070","planet":3,"type":"planet","caption":"Laboll","url":"https://nmsgalactichub.miraheze.org/wiki/Laboll"},
+  {"galaxy":0,"region":"D0589C1D","system":"0D2","type":"system","caption":"HUB17-D2 Bishupri","url":"https://nmsgalactichub.miraheze.org/wiki/HUB17-D2_Bishupri"},
+  {"galaxy":0,"region":"D0589C1D","system":"0D4","type":"system","caption":"HUB17-D4 Gensokyo","url":"https://nmsgalactichub.miraheze.org/wiki/HUB17-D4_Gensokyo"},
+  {"galaxy":0,"region":"D0589C1D","system":"16A","type":"system","caption":"HUB17-16A Competition Conflux","url":"https://nmsgalactichub.miraheze.org/wiki/HUB17-16A_Competition_Conflux"},
+  {"galaxy":0,"region":"D0589C1D","system":"1FF","planet":2,"type":"planet","caption":"Entsu 48/Z8","url":"https://nmsgalactichub.miraheze.org/wiki/Entsu_48/Z8"},
+  {"galaxy":0,"region":"D0588C1D","system":"095","type":"system","caption":"HUB18-95 Malus domestica","url":"https://nmsgalactichub.miraheze.org/wiki/HUB18-95_Malus_domestica"},
+  {"galaxy":0,"region":"D0588C1D","system":"095","planet":1,"type":"planet","caption":"Stayman","url":"https://nmsgalactichub.miraheze.org/wiki/Stayman"},
+  {"galaxy":0,"region":"D0588C1D","system":"095","planet":2,"type":"planet","caption":"Red Delicious","url":"https://nmsgalactichub.miraheze.org/wiki/Red_Delicious"},
+  {"galaxy":0,"region":"D0588C1D","system":"0C6","type":"system","caption":"HUB18-C6 Prunus serrulata","url":"https://nmsgalactichub.miraheze.org/wiki/HUB18-C6_Prunus_serrulata"},
+  {"galaxy":0,"region":"D0588C1D","system":"0D6","planet":4,"type":"planet","caption":"Naom Prime","url":"https://nmsgalactichub.miraheze.org/wiki/Naom_Prime"},
+  {"galaxy":0,"region":"D0588C1D","system":"0D7","type":"system","caption":"HUB18-D7 Solana","url":"https://nmsgalactichub.miraheze.org/wiki/HUB18-D7_Solana"},
+  {"galaxy":0,"region":"D0588C1D","system":"182","planet":3,"type":"planet","caption":"Yidna","url":"https://nmsgalactichub.miraheze.org/wiki/Yidna"},
+  {"galaxy":0,"region":"D0588C1D","system":"182","planet":4,"type":"planet","caption":"Alkane Delta","url":"https://nmsgalactichub.miraheze.org/wiki/Alkane_Delta"},
+  {"galaxy":0,"region":"D0588C1D","system":"1B6","type":"system","caption":"Acungca-Kion XV","url":"https://nmsgalactichub.miraheze.org/wiki/Acungca-Kion_XV"},
+  {"galaxy":0,"region":"D0588C1D","system":"1B6","planet":1,"type":"planet","caption":"Razio Minor","url":"https://nmsgalactichub.miraheze.org/wiki/Razio_Minor"},
+  {"galaxy":0,"region":"D0588C1D","system":"1B6","planet":2,"type":"planet","caption":"Rixhampano Hima","url":"https://nmsgalactichub.miraheze.org/wiki/Rixhampano_Hima"},
+  {"galaxy":0,"region":"D0588C1D","system":"1B6","planet":3,"type":"planet","caption":"Anyor 25/Y5","url":"https://nmsgalactichub.miraheze.org/wiki/Anyor_25/Y5"},
+  {"galaxy":0,"region":"D0588C1D","system":"1B6","planet":4,"type":"planet","caption":"Moga 27/K1","url":"https://nmsgalactichub.miraheze.org/wiki/Moga_27/K1"},
+  {"galaxy":0,"region":"D0588C1D","system":"1B6","planet":5,"type":"planet","caption":"Kuya 90/R8","url":"https://nmsgalactichub.miraheze.org/wiki/Kuya_90/R8"},
+  {"galaxy":0,"region":"D0588C1D","system":"1B6","planet":6,"type":"planet","caption":"Tavi K11","url":"https://nmsgalactichub.miraheze.org/wiki/Tavi_K11"},
+  {"galaxy":0,"region":"D0588C1D","system":"1BC","type":"system","caption":"HUB18-1BC Iupanagj","url":"https://nmsgalactichub.miraheze.org/wiki/HUB18-1BC_Iupanagj"},
+  {"galaxy":0,"region":"D0588C1D","system":"1BC","planet":5,"type":"planet","caption":"Cenarbor","url":"https://nmsgalactichub.miraheze.org/wiki/Cenarbor"},
+  {"galaxy":0,"region":"D0588C1D","system":"422","type":"system","caption":"HUB18-422 Liala's Daughters","url":"https://nmsgalactichub.miraheze.org/wiki/HUB18-422_Liala%27s_Daughters"},
+  {"galaxy":0,"region":"CE589C1E","system":"079","type":"system","caption":"HUB19-79 Noxion Void","url":"https://nmsgalactichub.miraheze.org/wiki/HUB19-79_Noxion_Void"},
+  {"galaxy":0,"region":"CE589C1E","system":"079","planet":1,"type":"planet","caption":"Ewdlewor Delta","url":"https://nmsgalactichub.miraheze.org/wiki/Ewdlewor_Delta"},
+  {"galaxy":0,"region":"CE589C1E","system":"079","planet":2,"type":"planet","caption":"Awre Omega","url":"https://nmsgalactichub.miraheze.org/wiki/Awre_Omega"},
+  {"galaxy":0,"region":"CE589C1E","system":"14F","type":"system","caption":"HUB19-14F Perrin's Hammer","url":"https://nmsgalactichub.miraheze.org/wiki/HUB19-14F_Perrin%27s_Hammer"},
+  {"galaxy":0,"region":"CE589C1E","system":"14F","planet":1,"type":"planet","caption":"Irois 97/W3","url":"https://nmsgalactichub.miraheze.org/wiki/Irois_97/W3"},
+  {"galaxy":0,"region":"CE589C1E","system":"15D","planet":3,"type":"planet","caption":"Adtown","url":"https://nmsgalactichub.miraheze.org/wiki/Adtown"},
+  {"galaxy":0,"region":"CE589C1E","system":"18B","planet":2,"type":"planet","caption":"Uccubus III","url":"https://nmsgalactichub.miraheze.org/wiki/Uccubus_III"},
+  {"galaxy":0,"region":"CE589C1E","system":"3EC","type":"system","caption":"HUB19-3EC Ambrosia","url":"https://nmsgalactichub.miraheze.org/wiki/HUB19-3EC_Ambrosia"},
+  {"galaxy":0,"region":"CE589C1E","system":"3EC","planet":2,"type":"planet","caption":"Irai","url":"https://nmsgalactichub.miraheze.org/wiki/Irai"},
+  {"galaxy":0,"region":"CE589C1E","system":"3EC","planet":3,"type":"planet","caption":"Ectiunt X","url":"https://nmsgalactichub.miraheze.org/wiki/Ectiunt_X"},
+  {"galaxy":0,"region":"CE588C1E","system":"036","planet":2,"type":"planet","caption":"Fazel","url":"https://nmsgalactichub.miraheze.org/wiki/Fazel"},
+  {"galaxy":0,"region":"CE588C1E","system":"036","planet":6,"type":"planet","caption":"Hakyn Omega","url":"https://nmsgalactichub.miraheze.org/wiki/Hakyn_Omega"},
+  {"galaxy":0,"region":"CE588C1E","system":"062","planet":4,"type":"planet","caption":"Zeleo Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Zeleo_Tau"},
+  {"galaxy":0,"region":"CE588C1E","system":"0BA","planet":2,"type":"planet","caption":"Motsu 95/T2","url":"https://nmsgalactichub.miraheze.org/wiki/Motsu_95/T2"},
+  {"galaxy":0,"region":"CE588C1E","system":"0BD","planet":5,"type":"planet","caption":"Esslearow Omega","url":"https://nmsgalactichub.miraheze.org/wiki/Esslearow_Omega"},
+  {"galaxy":0,"region":"CE588C1E","system":"0D3","planet":2,"type":"planet","caption":"Mogan 26/W8","url":"https://nmsgalactichub.miraheze.org/wiki/Mogan_26/W8"},
+  {"galaxy":0,"region":"CE588C1E","system":"137","type":"system","caption":"HUB20-137 Retro's Recall","url":"https://nmsgalactichub.miraheze.org/wiki/HUB20-137_Retro%27s_Recall"},
+  {"galaxy":0,"region":"CE588C1E","system":"137","planet":2,"type":"planet","caption":"Rilboruths Nosho","url":"https://nmsgalactichub.miraheze.org/wiki/Rilboruths_Nosho"},
+  {"galaxy":0,"region":"CE588C1E","system":"19C","planet":5,"type":"planet","caption":"Zan-Ark","url":"https://nmsgalactichub.miraheze.org/wiki/Zan-Ark"},
+  {"galaxy":0,"region":"CE588C1E","system":"3F0","type":"system","caption":"HUB20-3F0 Netsetse IV","url":"https://nmsgalactichub.miraheze.org/wiki/HUB20-3F0_Netsetse_IV"},
+  {"galaxy":0,"region":"CE588C1F","system":"402","type":"system","caption":"HUB21-402 Rom","url":"https://nmsgalactichub.miraheze.org/wiki/HUB21-402_Rom"},
+  {"galaxy":0,"region":"CE588C1F","system":"402","planet":2,"type":"planet","caption":"Baghul VII","url":"https://nmsgalactichub.miraheze.org/wiki/Baghul_VII"},
+  {"galaxy":0,"region":"CE589C1F","system":"026","type":"system","caption":"HUB22-26 Erkadniymixxx","url":"https://nmsgalactichub.miraheze.org/wiki/HUB22-26_Erkadniymixxx"},
+  {"galaxy":0,"region":"CE589C1F","system":"049","planet":2,"type":"planet","caption":"Boises VIII","url":"https://nmsgalactichub.miraheze.org/wiki/Boises_VIII"},
+  {"galaxy":0,"region":"CE589C1F","system":"05C","planet":1,"type":"planet","caption":"Jiid 90/N2","url":"https://nmsgalactichub.miraheze.org/wiki/Jiid_90/N2"},
+  {"galaxy":0,"region":"CE589C1F","system":"067","planet":6,"type":"planet","caption":"Hudenv","url":"https://nmsgalactichub.miraheze.org/wiki/Hudenv"},
+  {"galaxy":0,"region":"CE589C1F","system":"0B8","planet":2,"type":"planet","caption":"Amundsen","url":"https://nmsgalactichub.miraheze.org/wiki/Amundsen"},
+  {"galaxy":0,"region":"CE589C1F","system":"0C3","type":"system","caption":"HUB22-C3 Stardust","url":"https://nmsgalactichub.miraheze.org/wiki/HUB22-C3_Stardust"},
+  {"galaxy":0,"region":"CE589C1F","system":"0C3","planet":1,"type":"planet","caption":"Sprigatito","url":"https://nmsgalactichub.miraheze.org/wiki/Sprigatito"},
+  {"galaxy":0,"region":"CE589C1F","system":"421","planet":4,"type":"planet","caption":"Lela H34","url":"https://nmsgalactichub.miraheze.org/wiki/Lela_H34"},
+  {"galaxy":0,"region":"CE58AC1F","system":"011","type":"system","caption":"HUB23-11 Tazuphli","url":"https://nmsgalactichub.miraheze.org/wiki/HUB23-11_Tazuphli"},
+  {"galaxy":0,"region":"CE58AC1F","system":"065","type":"system","caption":"HUB23-65 Nitwich","url":"https://nmsgalactichub.miraheze.org/wiki/HUB23-65_Nitwich"},
+  {"galaxy":0,"region":"CE58AC1F","system":"065","planet":2,"type":"planet","caption":"Itho'an","url":"https://nmsgalactichub.miraheze.org/wiki/Itho%27an"},
+  {"galaxy":0,"region":"CE58AC1F","system":"096","type":"system","caption":"HUB23-96 Raguely","url":"https://nmsgalactichub.miraheze.org/wiki/HUB23-96_Raguely"},
+  {"galaxy":0,"region":"CE58AC1F","system":"096","planet":1,"type":"planet","caption":"Kufast Y30","url":"https://nmsgalactichub.miraheze.org/wiki/Kufast_Y30"},
+  {"galaxy":0,"region":"CE58AC1F","system":"096","planet":2,"type":"planet","caption":"Mobusha XVIII","url":"https://nmsgalactichub.miraheze.org/wiki/Mobusha_XVIII"},
+  {"galaxy":0,"region":"CE58AC1F","system":"096","planet":3,"type":"planet","caption":"Urham VIII","url":"https://nmsgalactichub.miraheze.org/wiki/Urham_VIII"},
+  {"galaxy":0,"region":"CE58AC1F","system":"0DD","type":"system","caption":"HUB23-DD Vitus","url":"https://nmsgalactichub.miraheze.org/wiki/HUB23-DD_Vitus"},
+  {"galaxy":0,"region":"CE58AC1F","system":"0DD","planet":2,"type":"planet","caption":"Moonshield","url":"https://nmsgalactichub.miraheze.org/wiki/Moonshield"},
+  {"galaxy":0,"region":"CE58AC1F","system":"136","type":"system","caption":"HUB23-136 lobotomy A1","url":"https://nmsgalactichub.miraheze.org/wiki/HUB23-136_lobotomy_A1"},
+  {"galaxy":0,"region":"CE58AC1F","system":"136","planet":2,"type":"planet","caption":"Lobotomy A1-2","url":"https://nmsgalactichub.miraheze.org/wiki/Lobotomy_A1-2"},
+  {"galaxy":0,"region":"CE58AC1F","system":"137","type":"system","caption":"HUB23-137 Old Hetman","url":"https://nmsgalactichub.miraheze.org/wiki/HUB23-137_Old_Hetman"},
+  {"galaxy":0,"region":"CE58AC1F","system":"167","type":"system","caption":"Elysian Terminus","url":"https://nmsgalactichub.miraheze.org/wiki/Elysian_Terminus"},
+  {"galaxy":0,"region":"CE58AC1F","system":"196","type":"system","caption":"HUB23-196 Enso","url":"https://nmsgalactichub.miraheze.org/wiki/HUB23-196_Enso"},
+  {"galaxy":0,"region":"CE58AC1F","system":"1DC","planet":2,"type":"planet","caption":"Oemf","url":"https://nmsgalactichub.miraheze.org/wiki/Oemf"},
+  {"galaxy":0,"region":"CE58AC1F","system":"1DC","planet":5,"type":"planet","caption":"Hani Prime","url":"https://nmsgalactichub.miraheze.org/wiki/Hani_Prime"},
+  {"galaxy":0,"region":"CE58AC1F","system":"1DC","planet":6,"type":"planet","caption":"Ulaho Major","url":"https://nmsgalactichub.miraheze.org/wiki/Ulaho_Major"},
+  {"galaxy":0,"region":"CE58AC1F","system":"1F0","type":"system","caption":"HUB23-1F0 Enbayan","url":"https://nmsgalactichub.miraheze.org/wiki/HUB23-1F0_Enbayan"},
+  {"galaxy":0,"region":"CE58AC1F","system":"419","type":"system","caption":"Hopetaw","url":"https://nmsgalactichub.miraheze.org/wiki/Hopetaw"},
+  {"galaxy":0,"region":"CE58AC1E","system":"001","type":"system","caption":"HUB24-1 Omardoins XI","url":"https://nmsgalactichub.miraheze.org/wiki/HUB24-1_Omardoins_XI"},
+  {"galaxy":0,"region":"CE58AC1E","system":"02E","type":"system","caption":"HUB24-2E Dioscoros V","url":"https://nmsgalactichub.miraheze.org/wiki/HUB24-2E_Dioscoros_V"},
+  {"galaxy":0,"region":"CE58AC1E","system":"053","type":"system","caption":"HUB24-53 Monty / Uhshyua VII","url":"https://nmsgalactichub.miraheze.org/wiki/HUB24-53_Monty"},
+  {"galaxy":0,"region":"CE58AC1E","system":"053","planet":2,"type":"planet","caption":"Kogak 16/G8","url":"https://nmsgalactichub.miraheze.org/wiki/Kogak_16/G8"},
+  {"galaxy":0,"region":"CE58AC1E","system":"054","planet":2,"type":"planet","caption":"Ukavaci","url":"https://nmsgalactichub.miraheze.org/wiki/Ukavaci"},
+  {"galaxy":0,"region":"CE58AC1E","system":"0A3","type":"system","caption":"HUB24-A3 Vilen","url":"https://nmsgalactichub.miraheze.org/wiki/HUB24-A3_Vilen"},
+  {"galaxy":0,"region":"CE58AC1E","system":"15B","type":"system","caption":"Gamyeoud","url":"https://nmsgalactichub.miraheze.org/wiki/Gamyeoud"},
+  {"galaxy":0,"region":"CE58AC1E","system":"3F3","planet":2,"type":"planet","caption":"Ruburydo","url":"https://nmsgalactichub.miraheze.org/wiki/Ruburydo"},
+  {"galaxy":0,"region":"CE58AC1D","system":"03C","type":"system","caption":"HUB25-3C Kairos","url":"https://nmsgalactichub.miraheze.org/wiki/HUB25-3C_Kairos"},
+  {"galaxy":0,"region":"CE58AC1D","system":"03C","planet":1,"type":"planet","caption":"Calida / Haruka / Khaza / Mendax Lin / Prima Eladari / Tavor","url":"https://nmsgalactichub.miraheze.org/wiki/Calida"},
+  {"galaxy":0,"region":"CE58AC1D","system":"09B","type":"system","caption":"HUB25-9B Eledsstad","url":"https://nmsgalactichub.miraheze.org/wiki/HUB25-9B_Eledsstad"},
+  {"galaxy":0,"region":"CE58AC1D","system":"09B","planet":1,"type":"planet","caption":"Nevanda Delta","url":"https://nmsgalactichub.miraheze.org/wiki/Nevanda_Delta"},
+  {"galaxy":0,"region":"CE58AC1D","system":"09B","planet":2,"type":"planet","caption":"Hadleyc Major","url":"https://nmsgalactichub.miraheze.org/wiki/Hadleyc_Major"},
+  {"galaxy":0,"region":"CE58AC1D","system":"09B","planet":3,"type":"planet","caption":"Raki D42","url":"https://nmsgalactichub.miraheze.org/wiki/Raki_D42"},
+  {"galaxy":0,"region":"CE58AC1D","system":"09C","type":"system","caption":"HUB25-9C Sleepy Hollow","url":"https://nmsgalactichub.miraheze.org/wiki/HUB25-9C_Sleepy_Hollow"},
+  {"galaxy":0,"region":"CE58AC1D","system":"0BF","type":"system","caption":"HUB25-BF Kedegor","url":"https://nmsgalactichub.miraheze.org/wiki/HUB25-BF_Kedegor"},
+  {"galaxy":0,"region":"CE58AC1D","system":"0BF","planet":1,"type":"planet","caption":"Otne","url":"https://nmsgalactichub.miraheze.org/wiki/Otne"},
+  {"galaxy":0,"region":"CE58AC1D","system":"0BF","planet":2,"type":"planet","caption":"Labo Major","url":"https://nmsgalactichub.miraheze.org/wiki/Labo_Major"},
+  {"galaxy":0,"region":"CE58AC1D","system":"0ED","type":"system","caption":"HUB25-ED Stjori","url":"https://nmsgalactichub.miraheze.org/wiki/HUB25-ED_Stjori"},
+  {"galaxy":0,"region":"CE58AC1D","system":"0ED","planet":1,"type":"planet","caption":"Evadu","url":"https://nmsgalactichub.miraheze.org/wiki/Evadu"},
+  {"galaxy":0,"region":"CE58AC1D","system":"0ED","planet":2,"type":"planet","caption":"Racourt Sabas","url":"https://nmsgalactichub.miraheze.org/wiki/Racourt_Sabas"},
+  {"galaxy":0,"region":"CE58AC1D","system":"0ED","planet":3,"type":"planet","caption":"Hinom","url":"https://nmsgalactichub.miraheze.org/wiki/Hinom"},
+  {"galaxy":0,"region":"CE58AC1D","system":"18C","type":"system","caption":"HUB25-18C Ismula","url":"https://nmsgalactichub.miraheze.org/wiki/HUB25-18C_Ismula"},
+  {"galaxy":0,"region":"CE58AC1D","system":"18C","planet":1,"type":"planet","caption":"Luyken Gamma","url":"https://nmsgalactichub.miraheze.org/wiki/Luyken_Gamma"},
+  {"galaxy":0,"region":"CE58AC1D","system":"18C","planet":2,"type":"planet","caption":"Moch Delta","url":"https://nmsgalactichub.miraheze.org/wiki/Moch_Delta"},
+  {"galaxy":0,"region":"CE58AC1D","system":"18C","planet":3,"type":"planet","caption":"Liskesb","url":"https://nmsgalactichub.miraheze.org/wiki/Liskesb"},
+  {"galaxy":0,"region":"CE58AC1D","system":"18C","planet":4,"type":"planet","caption":"Carylair Delta","url":"https://nmsgalactichub.miraheze.org/wiki/Carylair_Delta"},
+  {"galaxy":0,"region":"CE58AC1D","system":"18C","planet":5,"type":"planet","caption":"Cokpo II","url":"https://nmsgalactichub.miraheze.org/wiki/Cokpo_II"},
+  {"galaxy":0,"region":"CE58AC1D","system":"18C","planet":6,"type":"planet","caption":"Rigu 65/Y2","url":"https://nmsgalactichub.miraheze.org/wiki/Rigu_65/Y2"},
+  {"galaxy":0,"region":"CE58AC1D","system":"402","type":"system","caption":"HUB25-402 Erbert-Kado XI","url":"https://nmsgalactichub.miraheze.org/wiki/HUB25-402_Erbert-Kado_XI"},
+  {"galaxy":0,"region":"CE58AC1D","system":"402","planet":1,"type":"planet","caption":"Wokin D25","url":"https://nmsgalactichub.miraheze.org/wiki/Wokin_D25"},
+  {"galaxy":0,"region":"CE58AC1D","system":"402","planet":2,"type":"planet","caption":"Eraceyri Gamma","url":"https://nmsgalactichub.miraheze.org/wiki/Eraceyri_Gamma"},
+  {"galaxy":0,"region":"CE58AC1D","system":"402","planet":3,"type":"planet","caption":"Abdi Prime","url":"https://nmsgalactichub.miraheze.org/wiki/Abdi_Prime"},
+  {"galaxy":0,"region":"CE58AC1D","system":"402","planet":4,"type":"planet","caption":"Dalenap IX","url":"https://nmsgalactichub.miraheze.org/wiki/Dalenap_IX"},
+  {"galaxy":0,"region":"CE58AC1D","system":"402","planet":5,"type":"planet","caption":"Rylaion XIX","url":"https://nmsgalactichub.miraheze.org/wiki/Rylaion_XIX"},
+  {"galaxy":0,"region":"CE589C1D","system":"02D","planet":5,"type":"planet","caption":"Uneapot XVII","url":"https://nmsgalactichub.miraheze.org/wiki/Uneapot_XVII"},
+  {"galaxy":0,"region":"CE589C1D","system":"055","type":"system","caption":"HUB26-055 Nozenta-Nuda","url":"https://nmsgalactichub.miraheze.org/wiki/HUB26-055_Nozenta-Nuda"},
+  {"galaxy":0,"region":"CE589C1D","system":"055","planet":4,"type":"planet","caption":"Hazeleuc XVIII","url":"https://nmsgalactichub.miraheze.org/wiki/Hazeleuc_XVIII"},
+  {"galaxy":0,"region":"CE589C1D","system":"0A7","type":"system","caption":"HUB26-A7 Fussare XVI","url":"https://nmsgalactichub.miraheze.org/wiki/HUB26-A7_Fussare_XVI"},
+  {"galaxy":0,"region":"CE589C1D","system":"0A7","planet":1,"type":"planet","caption":"New Noogade","url":"https://nmsgalactichub.miraheze.org/wiki/New_Noogade"},
+  {"galaxy":0,"region":"CE589C1D","system":"0E0","type":"system","caption":"HUB26-E0 Vita Carnis","url":"https://nmsgalactichub.miraheze.org/wiki/HUB26-E0_Vita_Carnis"},
+  {"galaxy":0,"region":"CE589C1D","system":"0F1","type":"system","caption":"HUB26-F1 Lost Indigo III","url":"https://nmsgalactichub.miraheze.org/wiki/HUB26-F1_Lost_Indigo_III"},
+  {"galaxy":0,"region":"CE589C1D","system":"0FB","type":"system","caption":"HUB26-FB Mizuka-Igah XVIII","url":"https://nmsgalactichub.miraheze.org/wiki/HUB26-FB_Mizuka-Igah_XVIII"},
+  {"galaxy":0,"region":"CE589C1D","system":"0FD","planet":5,"type":"planet","caption":"Fristy Mooka","url":"https://nmsgalactichub.miraheze.org/wiki/Fristy_Mooka"},
+  {"galaxy":0,"region":"CE589C1D","system":"13C","type":"system","caption":"HUB26-13C Tajimi","url":"https://nmsgalactichub.miraheze.org/wiki/HUB26-13C_Tajimi"},
+  {"galaxy":0,"region":"CE589C1D","system":"13D","type":"system","caption":"HUB26-13D Hiurakan II","url":"https://nmsgalactichub.miraheze.org/wiki/HUB26-13D_Hiurakan_II"},
+  {"galaxy":0,"region":"CE589C1D","system":"1A5","type":"system","caption":"HUB26-1A5 Ignodi","url":"https://nmsgalactichub.miraheze.org/wiki/HUB26-1A5_Ignodi"},
+  {"galaxy":0,"region":"CE589C1D","system":"1A5","planet":1,"type":"planet","caption":"Ignodi II","url":"https://nmsgalactichub.miraheze.org/wiki/Ignodi_II"},
+  {"galaxy":0,"region":"CE589C1D","system":"1A5","planet":2,"type":"planet","caption":"Ignodi I","url":"https://nmsgalactichub.miraheze.org/wiki/Ignodi_I"},
+  {"galaxy":0,"region":"CE589C1D","system":"1A5","planet":3,"type":"planet","caption":"Ignodi III","url":"https://nmsgalactichub.miraheze.org/wiki/Ignodi_III"},
+  {"galaxy":0,"region":"CE588C1D","system":"007","type":"system","caption":"HUB27-07 Sarkas-Hava","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-07_Sarkas-Hava"},
+  {"galaxy":0,"region":"CE588C1D","system":"027","type":"system","caption":"HUB27-27 Itysai-Lulr","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-27_Itysai-Lulr"},
+  {"galaxy":0,"region":"CE588C1D","system":"029","type":"system","caption":"HUB27-29 Throne of Lear","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-29_Throne_of_Lear"},
+  {"galaxy":0,"region":"CE588C1D","system":"029","planet":1,"type":"planet","caption":"Miniss Burst","url":"https://nmsgalactichub.miraheze.org/wiki/Miniss_Burst"},
+  {"galaxy":0,"region":"CE588C1D","system":"029","planet":2,"type":"planet","caption":"Ideobard Archea","url":"https://nmsgalactichub.miraheze.org/wiki/Ideobard_Archea"},
+  {"galaxy":0,"region":"CE588C1D","system":"029","planet":3,"type":"planet","caption":"Obscuria Scorcha","url":"https://nmsgalactichub.miraheze.org/wiki/Obscuria_Scorcha"},
+  {"galaxy":0,"region":"CE588C1D","system":"029","planet":4,"type":"planet","caption":"Nid'hogg","url":"https://nmsgalactichub.miraheze.org/wiki/Nid%27hogg"},
+  {"galaxy":0,"region":"CE588C1D","system":"029","planet":5,"type":"planet","caption":"Viannon","url":"https://nmsgalactichub.miraheze.org/wiki/Viannon"},
+  {"galaxy":0,"region":"CE588C1D","system":"029","planet":6,"type":"planet","caption":"Kushui","url":"https://nmsgalactichub.miraheze.org/wiki/Kushui"},
+  {"galaxy":0,"region":"CE588C1D","system":"032","type":"system","caption":"HUB27-32 Jojens-Yovyyus","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-32_Jojens-Yovyyus"},
+  {"galaxy":0,"region":"CE588C1D","system":"035","type":"system","caption":"HUB27-35 Tharakis","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-35_Tharakis"},
+  {"galaxy":0,"region":"CE588C1D","system":"035","planet":1,"type":"planet","caption":"Ēliuin","url":"https://nmsgalactichub.miraheze.org/wiki/%C4%92liuin"},
+  {"galaxy":0,"region":"CE588C1D","system":"035","planet":2,"type":"planet","caption":"Naevin","url":"https://nmsgalactichub.miraheze.org/wiki/Naevin"},
+  {"galaxy":0,"region":"CE588C1D","system":"035","planet":3,"type":"planet","caption":"Akio","url":"https://nmsgalactichub.miraheze.org/wiki/Akio"},
+  {"galaxy":0,"region":"CE588C1D","system":"053","type":"system","caption":"HUB27-53 Minish Realm","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-53_Minish_Realm"},
+  {"galaxy":0,"region":"CE588C1D","system":"053","planet":4,"type":"planet","caption":"Himdala","url":"https://nmsgalactichub.miraheze.org/wiki/Himdala"},
+  {"galaxy":0,"region":"CE588C1D","system":"065","type":"system","caption":"HUB27-65 Baseku","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-65_Baseku"},
+  {"galaxy":0,"region":"CE588C1D","system":"065","planet":1,"type":"planet","caption":"Isonym XVI","url":"https://nmsgalactichub.miraheze.org/wiki/Isonym_XVI"},
+  {"galaxy":0,"region":"CE588C1D","system":"065","planet":2,"type":"planet","caption":"Mephi","url":"https://nmsgalactichub.miraheze.org/wiki/Mephi"},
+  {"galaxy":0,"region":"CE588C1D","system":"065","planet":3,"type":"planet","caption":"Lavi XVI","url":"https://nmsgalactichub.miraheze.org/wiki/Lavi_XVI"},
+  {"galaxy":0,"region":"CE588C1D","system":"065","planet":4,"type":"planet","caption":"Elmecu","url":"https://nmsgalactichub.miraheze.org/wiki/Elmecu"},
+  {"galaxy":0,"region":"CE588C1D","system":"065","planet":5,"type":"planet","caption":"Lobrid S39","url":"https://nmsgalactichub.miraheze.org/wiki/Lobrid_S39"},
+  {"galaxy":0,"region":"CE588C1D","system":"065","planet":6,"type":"planet","caption":"Taffor XIX","url":"https://nmsgalactichub.miraheze.org/wiki/Taffor_XIX"},
+  {"galaxy":0,"region":"CE588C1D","system":"067","type":"system","caption":"HUB27-67 Eistadl XVIII","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-67_Eistadl_XVIII"},
+  {"galaxy":0,"region":"CE588C1D","system":"071","planet":1,"type":"planet","caption":"Cayre XV","url":"https://nmsgalactichub.miraheze.org/wiki/Cayre_XV"},
+  {"galaxy":0,"region":"CE588C1D","system":"075","type":"system","caption":"HUB27-25 Jearkin-Agmo","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-25_Jearkin-Agmo"},
+  {"galaxy":0,"region":"CE588C1D","system":"07C","type":"system","caption":"HUB27-7C Nimarkis","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-7C_Nimarkis"},
+  {"galaxy":0,"region":"CE588C1D","system":"07C","planet":1,"type":"planet","caption":"New Ehracuse","url":"https://nmsgalactichub.miraheze.org/wiki/New_Ehracuse"},
+  {"galaxy":0,"region":"CE588C1D","system":"07C","planet":2,"type":"planet","caption":"Twayn XVIII","url":"https://nmsgalactichub.miraheze.org/wiki/Twayn_XVIII"},
+  {"galaxy":0,"region":"CE588C1D","system":"07C","planet":3,"type":"planet","caption":"Cadieg XIII","url":"https://nmsgalactichub.miraheze.org/wiki/Cadieg_XIII"},
+  {"galaxy":0,"region":"CE588C1D","system":"07C","planet":4,"type":"planet","caption":"Poylos O16","url":"https://nmsgalactichub.miraheze.org/wiki/Poylos_O16"},
+  {"galaxy":0,"region":"CE588C1D","system":"08D","type":"system","caption":"HUB27-8D Rajamdo-Nong VI","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-8D_Rajamdo-Nong_VI"},
+  {"galaxy":0,"region":"CE588C1D","system":"0A6","type":"system","caption":"HUB27-A6 Ibladud","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-A6_Ibladud"},
+  {"galaxy":0,"region":"CE588C1D","system":"0BC","type":"system","caption":"HUB27-BC Ekings-Itr","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-BC_Ekings-Itr"},
+  {"galaxy":0,"region":"CE588C1D","system":"0BC","planet":1,"type":"planet","caption":"Nolulave XVII","url":"https://nmsgalactichub.miraheze.org/wiki/Nolulave_XVII"},
+  {"galaxy":0,"region":"CE588C1D","system":"0DC","type":"system","caption":"HUB27-DC Ivnokk","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-DC_Ivnokk"},
+  {"galaxy":0,"region":"CE588C1D","system":"0DC","planet":1,"type":"planet","caption":"Midor 18/K1","url":"https://nmsgalactichub.miraheze.org/wiki/Midor_18/K1"},
+  {"galaxy":0,"region":"CE588C1D","system":"0DC","planet":2,"type":"planet","caption":"Chus Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Chus_Tau"},
+  {"galaxy":0,"region":"CE588C1D","system":"0DC","planet":4,"type":"planet","caption":"The Dark Moon","url":"https://nmsgalactichub.miraheze.org/wiki/The_Dark_Moon"},
+  {"galaxy":0,"region":"CE588C1D","system":"0DC","planet":5,"type":"planet","caption":"The Light Moon","url":"https://nmsgalactichub.miraheze.org/wiki/The_Light_Moon"},
+  {"galaxy":0,"region":"CE588C1D","system":"0DC","planet":6,"type":"planet","caption":"Asterion / Wottaw Prime","url":"https://nmsgalactichub.miraheze.org/wiki/Asterion"},
+  {"galaxy":0,"region":"CE588C1D","system":"0DF","type":"system","caption":"HUB27-DF Urodun-Lupoim","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-DF_Urodun-Lupoim"},
+  {"galaxy":0,"region":"CE588C1D","system":"0E2","type":"system","caption":"HUB27-E2 Heggjo","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-E2_Heggjo"},
+  {"galaxy":0,"region":"CE588C1D","system":"0F8","type":"system","caption":"HUB27-F8 Divalba-Unxu","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-F8_Divalba-Unxu"},
+  {"galaxy":0,"region":"CE588C1D","system":"0F8","planet":5,"type":"planet","caption":"Niaterit","url":"https://nmsgalactichub.miraheze.org/wiki/Niaterit"},
+  {"galaxy":0,"region":"CE588C1D","system":"102","type":"system","caption":"HUB27-102 Zeepzorp","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-102_Zeepzorp"},
+  {"galaxy":0,"region":"CE588C1D","system":"120","planet":3,"type":"planet","caption":"Ralanch X","url":"https://nmsgalactichub.miraheze.org/wiki/Ralanch_X"},
+  {"galaxy":0,"region":"CE588C1D","system":"12A","type":"system","caption":"HUB27-12A Vafilma","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-12A_Vafilma"},
+  {"galaxy":0,"region":"CE588C1D","system":"153","type":"system","caption":"HUB27-153 Galdud","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-153_Galdud"},
+  {"galaxy":0,"region":"CE588C1D","system":"193","type":"system","caption":"HUB27-193 Tirpri-Rabus","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-193_Tirpri-Rabus"},
+  {"galaxy":0,"region":"CE588C1D","system":"193","planet":1,"type":"planet","caption":"Koha 67/Y3","url":"https://nmsgalactichub.miraheze.org/wiki/Koha_67/Y3"},
+  {"galaxy":0,"region":"CE588C1D","system":"193","planet":2,"type":"planet","caption":"Lack","url":"https://nmsgalactichub.miraheze.org/wiki/Lack"},
+  {"galaxy":0,"region":"CE588C1D","system":"1B0","type":"system","caption":"HUB27-1B0 Aldebaran","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-1B0_Aldebaran"},
+  {"galaxy":0,"region":"CE588C1D","system":"1DC","type":"system","caption":"HUB27-1DC The Silver Cord","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-1DC_The_Silver_Cord"},
+  {"galaxy":0,"region":"CE588C1D","system":"1DE","type":"system","caption":"Hub27-1DE Padagbo","url":"https://nmsgalactichub.miraheze.org/wiki/Hub27-1DE_Padagbo"},
+  {"galaxy":0,"region":"CE588C1D","system":"1DE","planet":4,"type":"planet","caption":"Torio Tau","url":"https://nmsgalactichub.miraheze.org/wiki/Torio_Tau"},
+  {"galaxy":0,"region":"CE588C1D","system":"200","type":"system","caption":"HUB27-200 Yisolvfil","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-200_Yisolvfil"},
+  {"galaxy":0,"region":"CE588C1D","system":"3FE","type":"system","caption":"HUB27-3FC Tointak-Eyua","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-3FC_Tointak-Eyua"},
+  {"galaxy":0,"region":"CE588C1D","system":"40A","type":"system","caption":"HUB27-40A Vasysitol II","url":"https://nmsgalactichub.miraheze.org/wiki/HUB27-40A_Vasysitol_II"},
+  {"galaxy":0,"region":"CE588C1D","system":"426","planet":3,"type":"planet","caption":"Iphaslin","url":"https://nmsgalactichub.miraheze.org/wiki/Iphaslin"}
+]
 }

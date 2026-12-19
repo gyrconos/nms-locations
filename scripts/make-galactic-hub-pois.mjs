@@ -21,7 +21,9 @@
  * Addresses come from the page's glyphs (P SSS YY ZZZ XXX); a system without glyphs falls
  * back to its coordinates (XXXX:YYYY:ZZZZ:SSSS). Pages of another galaxy, user pages and
  * pages whose address is missing, unreadable or outside the hub's regions are skipped and
- * listed. Pages for the same place are merged (captions joined, the first page is the url).
+ * listed. Pages for the same place are merged (captions joined, the first page is the url),
+ * except that when only one of two such pages has coordinates naming the same system as the
+ * glyphs, the other is taken to have copied its glyphs and is skipped.
  */
 import { writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -135,13 +137,25 @@ async function makeHub(id, { galaxy, galaxyName, mainPage, template }) {
       return skipped.push(`${kind} ${row.page}: galaxy ${row.Galaxy}`);
     const address = fromGlyphs(row.Glyphs) ?? (kind === 'system' ? fromCoordinates(row.Coordinates) : undefined);
     if (!address) return skipped.push(`${kind} ${row.page}: no readable glyphs${kind === 'system' ? ' or coordinates' : ''}`);
+    // Do the page's coordinates name the same system as its glyphs? (undefined: no readable coordinates)
+    const fromCoords = fromCoordinates(row.Coordinates);
+    const agrees = fromCoords && fromCoords.system === address.system;
     if (!addresses.has(address.region))
       return skipped.push(`${kind} ${row.page}: address ${address.region} is not a hub region (page says ${row.Region})`);
     const type = kind === 'system' ? 'system' : 'planet';
     if (type === 'planet' && address.planet === 0) return skipped.push(`${kind} ${row.page}: planet glyph 0`);
     const key = `${type}:${address.region}:${address.system}${type === 'planet' ? `:${address.planet}` : ''}`;
     const existing = points.get(key);
-    if (existing) {
+    // Two pages at one place, one whose coordinates agree with the glyphs and one whose
+    // don't: the other page's glyphs were most likely copied, so keep only the agreeing one.
+    const conflict = (page, glyphs, coordinates) =>
+      `${kind} ${page}: glyphs ${glyphs} are those of another page, coordinates ${coordinates} are not`;
+    if (existing && existing.first.agrees === true && agrees === false)
+      return skipped.push(conflict(row.page, row.Glyphs, row.Coordinates));
+    if (existing && existing.first.agrees === false && agrees === true && existing.pages.length === 1) {
+      skipped.push(conflict(existing.pages[0], existing.first.glyphs, existing.first.coordinates));
+      points.delete(key);
+    } else if (existing) {
       if (!existing.caption.split(' / ').includes(name)) existing.caption += ` / ${name}`;
       existing.pages.push(row.page);
       return;
@@ -150,6 +164,7 @@ async function makeHub(id, { galaxy, galaxyName, mainPage, template }) {
       galaxy, region: address.region, system: address.system,
       ...(type === 'planet' ? { planet: address.planet } : {}),
       type, caption: name, url: pageURL(row.page), pages: [row.page],
+      first: { agrees, glyphs: row.Glyphs, coordinates: row.Coordinates },
     });
   }
   for (const row of systemRows) add('system', row);
@@ -163,7 +178,7 @@ async function makeHub(id, { galaxy, galaxyName, mainPage, template }) {
     galaxy, region: r.address, type: 'region', caption: `HUB${r.hub} ${name}`, url: pageURL(name),
   }));
   const shared = [...points.values()].filter((p) => p.pages.length > 1);
-  const pois = [...regionPoints, ...[...points.values()].sort(byAddress).map(({ pages, ...p }) => p)];
+  const pois = [...regionPoints, ...[...points.values()].sort(byAddress).map(({ pages, first, ...p }) => p)];
 
   writeFileSync(out, `{\n  "$schema": "https://nmsgalaxymap.com/schema/poi-collection.schema.json",\n  "title": "NMS Galactic Hub ${galaxyName}",\n`
     + `  "description": "The ${galaxyName} regions of the Galactic Hub, with the systems, planets and moons documented on its wiki",\n`
