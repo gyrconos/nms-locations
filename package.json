@@ -6,6 +6,9 @@
   "scripts": {
     "build": "node scripts/build-index.mjs",
     "check": "node scripts/build-index.mjs --check",
+    "make:expeditions": "node scripts/make-expedition-pois.mjs",
+    "make:galactic-hub": "node scripts/make-galactic-hub-pois.mjs",
+    "make:region-cube": "node scripts/make-region-cube.mjs",
     "update-schema": "curl -sf https://nmsgalaxymap.com/schema/poi-collection.schema.json -o schema/poi-collection.schema.json"
   },
   "engines": {

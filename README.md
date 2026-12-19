@@ -22,3 +22,13 @@ npm run build     # build _site/ locally, as GitHub Actions does
 ```
 
 `schema/` holds a copy of the POI schema so builds don't depend on nmsgalaxymap.com being up; refresh it with `npm run update-schema`.
+
+## Generated collections
+
+Some collections are built by scripts in `scripts/` (Node 20 or later, no dependencies). Run one again to refresh its collection, then review the diff:
+
+| Collection | Command | Source |
+| --- | --- | --- |
+| `misc/nms-expeditions.json` | `npm run make:expeditions` | [cwmonkey/nms-expeditions](https://github.com/cwmonkey/nms-expeditions), pinned to one commit (`COMMIT` in the script) |
+| `communities/nms-galactic-hub-*.json` | `npm run make:galactic-hub -- [euclid\|calypso\|eissentam]` | the [Galactic Hub wiki](https://nmsgalactichub.miraheze.org/) (live, so results change as the wiki does) |
+| `test/region-cube-*.json` | `npm run make:region-cube -- <size> <x> <y> <z> <out.json>` | computed; see the script for the arguments of each cube |
